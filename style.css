@@ -33,3 +33,6 @@ body.focus-training{height:100vh;height:100dvh;min-height:0;overflow:hidden;over
 
 /* v0.7 */
 .undo-grade{font-size:12px;min-height:32px;padding:5px;margin:4px 0!important}.attached-preview,.source-photo img{width:100%;max-height:420px;object-fit:contain;border-radius:12px;margin:8px 0}.source-photo{width:100%;text-align:left;color:var(--muted)}.source-photo summary,.verb-entry summary{cursor:pointer;padding:8px 0}.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.calendar-day{aspect-ratio:1;display:grid;place-items:center;border-radius:7px;background:#151224;font-size:12px;color:var(--muted)}.calendar-day.done{background:#634d8e;color:white}.calendar-day.goal{background:#ff7eb6;color:#17101e}.verb-entry button{font-size:13px;padding:6px 10px}.session-card .term{overflow-wrap:anywhere}
+
+/* Academy */
+.academy-formula{background:#151224;border-left:3px solid var(--pink);padding:12px;border-radius:8px;margin:10px 0 18px;overflow-wrap:anywhere;color:#f5c2df}.academy-option{text-align:left;overflow-wrap:anywhere}.academy-option:disabled{opacity:1}.academy-right{background:#214d3e;color:#a6f2cc}.academy-wrong{background:#592c42;color:#ffc2cb}#acadList .group-title{margin:18px 0 8px}#acadMsg:empty{display:none}
