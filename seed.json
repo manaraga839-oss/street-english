@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "collection": "GTA VI — Gellhorn Fun Fair",
+  "cards": [
+    {
+      "english": "Despite",
+      "russian": "Несмотря на",
+      "ipa": "/dɪˈspaɪt/",
+      "explanation": "Предлог: после него ставится существительное или герундий, а не обычное предложение.",
+      "context": "Despite your youth.",
+      "context_translation": "Несмотря на твою молодость.",
+      "examples": [
+        {
+          "english": "Despite the rain, we went out.",
+          "russian": "Несмотря на дождь, мы вышли."
+        },
+        {
+          "english": "Despite being tired, she kept working.",
+          "russian": "Несмотря на усталость, она продолжала работать."
+        }
+      ],
+      "level": "B1",
+      "type": "word",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "grammar"
+      ]
+    },
+    {
+      "english": "Youth",
+      "russian": "Молодость",
+      "ipa": "/juːθ/",
+      "explanation": "Период жизни; также молодёжь как группа людей.",
+      "context": "Despite your youth.",
+      "context_translation": "Несмотря на твою молодость.",
+      "examples": [
+        {
+          "english": "He spent his youth in Miami.",
+          "russian": "Он провёл молодость в Майами."
+        },
+        {
+          "english": "I miss my youth.",
+          "russian": "Я скучаю по своей молодости."
+        }
+      ],
+      "level": "B1",
+      "type": "word",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "life"
+      ]
+    },
+    {
+      "english": "The time had come",
+      "russian": "Пришло время",
+      "ipa": "/ðə taɪm hæd kʌm/",
+      "explanation": "Past Perfect: момент наступил до другого события в прошлом.",
+      "context": "The time had come for you to go back home.",
+      "context_translation": "Пришло время тебе вернуться домой.",
+      "examples": [
+        {
+          "english": "The time had come to leave.",
+          "russian": "Пришло время уходить."
+        },
+        {
+          "english": "She knew the time had come to act.",
+          "russian": "Она знала, что настало время действовать."
+        }
+      ],
+      "level": "B1",
+      "type": "grammar",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "grammar"
+      ]
+    },
+    {
+      "english": "Make sure",
+      "russian": "Убедиться; позаботиться о том, чтобы",
+      "ipa": "/meɪk ʃʊr/",
+      "explanation": "Make sure + that или предложение: проверить или обеспечить результат.",
+      "context": "He made sure that your last day was joyful.",
+      "context_translation": "Он позаботился, чтобы твой последний день был радостным.",
+      "examples": [
+        {
+          "english": "Make sure the door is locked.",
+          "russian": "Убедись, что дверь заперта."
+        },
+        {
+          "english": "I will make sure you get home safely.",
+          "russian": "Я позабочусь, чтобы ты безопасно добрался домой."
+        }
+      ],
+      "level": "A2",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "daily"
+      ]
+    },
+    {
+      "english": "Joyful",
+      "russian": "Радостный",
+      "ipa": "/ˈdʒɔɪfəl/",
+      "explanation": "Прилагательное: наполненный радостью.",
+      "context": "Your last day was joyful.",
+      "context_translation": "Твой последний день был радостным.",
+      "examples": [
+        {
+          "english": "It was a joyful occasion.",
+          "russian": "Это было радостное событие."
+        },
+        {
+          "english": "She gave a joyful laugh.",
+          "russian": "Она радостно рассмеялась."
+        }
+      ],
+      "level": "B1",
+      "type": "word",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "feelings"
+      ]
+    },
+    {
+      "english": "Without care",
+      "russian": "Без забот; беспечно",
+      "ipa": "/wɪˈðaʊt ker/",
+      "explanation": "Здесь означает без тревог; в других контекстах может означать небрежно.",
+      "context": "Joyful and without care.",
+      "context_translation": "Радостный и беззаботный.",
+      "examples": [
+        {
+          "english": "They danced without a care.",
+          "russian": "Они беззаботно танцевали."
+        },
+        {
+          "english": "He handled the glass without care.",
+          "russian": "Он небрежно обращался со стеклом."
+        }
+      ],
+      "level": "B1",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "feelings"
+      ]
+    },
+    {
+      "english": "Cracked out",
+      "russian": "Под воздействием крэка",
+      "ipa": "/krækt aʊt/",
+      "explanation": "Грубоватый сленг: в данном контексте под действием крэк-кокаина; иногда гиперболически о возбуждённом состоянии.",
+      "context": "Cracked out on top of the big wheel.",
+      "context_translation": "Под крэком на вершине колеса обозрения.",
+      "examples": [
+        {
+          "english": "He looked cracked out.",
+          "russian": "Он выглядел так, словно был под крэком."
+        },
+        {
+          "english": "The character was acting cracked out.",
+          "russian": "Персонаж вёл себя как под крэком."
+        }
+      ],
+      "level": "C1",
+      "type": "slang",
+      "register": "slang",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "slang"
+      ]
+    },
+    {
+      "english": "Bright future",
+      "russian": "Светлое будущее",
+      "ipa": "/braɪt ˈfjuːtʃər/",
+      "explanation": "Bright здесь переносно означает успешный, перспективный.",
+      "context": "You had a very bright and promising future.",
+      "context_translation": "У тебя было очень светлое и многообещающее будущее.",
+      "examples": [
+        {
+          "english": "You have a bright future.",
+          "russian": "У тебя светлое будущее."
+        },
+        {
+          "english": "She sees a bright future for the team.",
+          "russian": "Она видит светлое будущее команды."
+        }
+      ],
+      "level": "B1",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "life"
+      ]
+    },
+    {
+      "english": "Promising",
+      "russian": "Многообещающий",
+      "ipa": "/ˈprɑːmɪsɪŋ/",
+      "explanation": "О том, что имеет хорошие перспективы.",
+      "context": "A very bright and promising future.",
+      "context_translation": "Очень светлое и многообещающее будущее.",
+      "examples": [
+        {
+          "english": "He is a promising young artist.",
+          "russian": "Он многообещающий молодой художник."
+        },
+        {
+          "english": "The results look promising.",
+          "russian": "Результаты выглядят обнадёживающими."
+        }
+      ],
+      "level": "B1",
+      "type": "word",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "life"
+      ]
+    },
+    {
+      "english": "Ahead of you",
+      "russian": "Впереди тебя",
+      "ipa": "/əˈhed əv juː/",
+      "explanation": "Может описывать положение в пространстве или будущее.",
+      "context": "Future with us ahead of you.",
+      "context_translation": "Будущее вместе с нами, которое ждало тебя.",
+      "examples": [
+        {
+          "english": "You have your whole life ahead of you.",
+          "russian": "У тебя вся жизнь впереди."
+        },
+        {
+          "english": "There is a car ahead of you.",
+          "russian": "Перед тобой машина."
+        }
+      ],
+      "level": "B1",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "life"
+      ]
+    },
+    {
+      "english": "One hell of a",
+      "russian": "Чертовски; невероятный",
+      "ipa": "/wʌn hel əv ə/",
+      "explanation": "Разговорное усиление перед существительным; может выражать как восхищение, так и неприятное впечатление.",
+      "context": "You were one hell of a talent.",
+      "context_translation": "Ты была чертовски талантливой.",
+      "examples": [
+        {
+          "english": "That was one hell of a race.",
+          "russian": "Вот это была гонка!"
+        },
+        {
+          "english": "He is one hell of a driver.",
+          "russian": "Он чертовски хороший водитель."
+        }
+      ],
+      "level": "B2",
+      "type": "idiom",
+      "register": "informal",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "slang"
+      ]
+    },
+    {
+      "english": "Ferris wheel",
+      "russian": "Колесо обозрения",
+      "ipa": "/ˈferɪs wiːl/",
+      "explanation": "Большое колесо с кабинками в парке развлечений.",
+      "context": "On top of the Ferris wheel.",
+      "context_translation": "На вершине колеса обозрения.",
+      "examples": [
+        {
+          "english": "We rode the Ferris wheel.",
+          "russian": "Мы прокатились на колесе обозрения."
+        },
+        {
+          "english": "The Ferris wheel is closed.",
+          "russian": "Колесо обозрения закрыто."
+        }
+      ],
+      "level": "B1",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "rides"
+      ]
+    },
+    {
+      "english": "Merry-go-round",
+      "russian": "Карусель",
+      "ipa": "/ˈmeri ɡoʊ raʊnd/",
+      "explanation": "Карусель, обычно с фигурками лошадей; также переносно о повторяющемся круговороте.",
+      "context": "Not on some merry-go-round bullshit.",
+      "context_translation": "Не на какой-то сраной карусели.",
+      "examples": [
+        {
+          "english": "The kids love the merry-go-round.",
+          "russian": "Дети любят карусель."
+        },
+        {
+          "english": "We got on the merry-go-round.",
+          "russian": "Мы сели на карусель."
+        }
+      ],
+      "level": "B1",
+      "type": "word",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "rides"
+      ]
+    },
+    {
+      "english": "Bumper car",
+      "russian": "Машинка на автодроме",
+      "ipa": "/ˈbʌmpər kɑːr/",
+      "explanation": "Аттракцион с электрическими машинками, которые могут сталкиваться.",
+      "context": "Bumper car wheel in one hand.",
+      "context_translation": "Руль машинки на автодроме в одной руке.",
+      "examples": [
+        {
+          "english": "We drove bumper cars at the fair.",
+          "russian": "Мы катались на машинках на ярмарке."
+        },
+        {
+          "english": "The bumper car hit the wall.",
+          "russian": "Машинка врезалась в стену."
+        }
+      ],
+      "level": "B1",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "rides"
+      ]
+    },
+    {
+      "english": "Wish you were still with us",
+      "russian": "Хотелось бы, чтобы ты всё ещё был с нами",
+      "ipa": "/wɪʃ ju wər stɪl wɪð ʌs/",
+      "explanation": "I wish + Past Simple выражает желание, противоречащее настоящему. I в начале может опускаться в неформальной записи.",
+      "context": "Wish you were still with us.",
+      "context_translation": "Хотелось бы, чтобы ты всё ещё был с нами.",
+      "examples": [
+        {
+          "english": "I wish you were here.",
+          "russian": "Хотелось бы, чтобы ты был здесь."
+        },
+        {
+          "english": "I wish I had more time.",
+          "russian": "Хотелось бы, чтобы у меня было больше времени."
+        }
+      ],
+      "level": "B1",
+      "type": "grammar",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "grammar"
+      ]
+    },
+    {
+      "english": "To the end",
+      "russian": "До самого конца",
+      "ipa": "/tə ði end/",
+      "explanation": "Вплоть до окончания чего-либо.",
+      "context": "Daddy’s Big Boy to the end.",
+      "context_translation": "Папин большой мальчик до самого конца.",
+      "examples": [
+        {
+          "english": "Stay with me to the end.",
+          "russian": "Останься со мной до конца."
+        },
+        {
+          "english": "We watched the movie to the end.",
+          "russian": "Мы досмотрели фильм до конца."
+        }
+      ],
+      "level": "A2",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "daily"
+      ]
+    },
+    {
+      "english": "Soup up",
+      "russian": "Прокачать; модернизировать",
+      "ipa": "/suːp ʌp/",
+      "explanation": "Фразовый глагол: повысить мощность или производительность, особенно автомобиля.",
+      "context": "Soup up the ATV.",
+      "context_translation": "Прокачать квадроцикл.",
+      "examples": [
+        {
+          "english": "He souped up his old car.",
+          "russian": "Он прокачал свою старую машину."
+        },
+        {
+          "english": "They want to soup up the engine.",
+          "russian": "Они хотят модернизировать двигатель."
+        }
+      ],
+      "level": "B2",
+      "type": "phrasal_verb",
+      "register": "informal",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "cars"
+      ]
+    },
+    {
+      "english": "Gonna",
+      "russian": "Собираюсь; буду",
+      "ipa": "/ˈɡʌnə/",
+      "explanation": "Неформальное произношение going to перед глаголом; не употребляется вместо going to перед названием места.",
+      "context": "Looks like I’m gonna be able to…",
+      "context_translation": "Похоже, я смогу…",
+      "examples": [
+        {
+          "english": "I’m gonna call you later.",
+          "russian": "Я позвоню тебе позже."
+        },
+        {
+          "english": "What are you gonna do?",
+          "russian": "Что ты собираешься делать?"
+        }
+      ],
+      "level": "A2",
+      "type": "slang",
+      "register": "informal",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "slang"
+      ]
+    },
+    {
+      "english": "Killing it",
+      "russian": "Отжигать; показывать класс",
+      "ipa": "/ˈkɪlɪŋ ɪt/",
+      "explanation": "Идиома kill it: отлично справляться, добиваться впечатляющих результатов. Не буквальное значение kill.",
+      "context": "Killing it on the tracks.",
+      "context_translation": "Отжигает на гоночных трассах.",
+      "examples": [
+        {
+          "english": "You’re killing it today!",
+          "russian": "Сегодня ты просто жжёшь!"
+        },
+        {
+          "english": "She’s killing it at work.",
+          "russian": "Она отлично справляется на работе."
+        }
+      ],
+      "level": "B2",
+      "type": "idiom",
+      "register": "informal",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "slang"
+      ]
+    },
+    {
+      "english": "Rest in peace",
+      "russian": "Покойся с миром",
+      "ipa": "/rest ɪn piːs/",
+      "explanation": "Традиционное выражение соболезнования об умершем; сокращение RIP.",
+      "context": "Rest in peace.",
+      "context_translation": "Покойся с миром.",
+      "examples": [
+        {
+          "english": "May he rest in peace.",
+          "russian": "Пусть он покоится с миром."
+        },
+        {
+          "english": "Rest in peace, my friend.",
+          "russian": "Покойся с миром, мой друг."
+        }
+      ],
+      "level": "B1",
+      "type": "phrase",
+      "register": "neutral",
+      "source": "GTA VI — Gellhorn Fun Fair",
+      "tags": [
+        "GTA VI",
+        "memorial"
+      ]
+    }
+  ]
+}
