@@ -1,0 +1,1756 @@
+{
+  "schema_version": 1,
+  "collection": "Неправильные глаголы",
+  "cards": [
+    {
+      "english": "be",
+      "russian": "быть; находиться",
+      "ipa": "",
+      "explanation": "V1: be; V2: was / were; V3: been. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. В настоящем am/is/are, в прошедшем was/were; вопросы и отрицания без do.",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I am at home.",
+          "russian": "Я дома."
+        },
+        {
+          "english": "I was at home yesterday.",
+          "russian": "Я вчера был дома."
+        },
+        {
+          "english": "I have been here before.",
+          "russian": "Я уже здесь бывал."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "be",
+        "past": "was / were",
+        "participle": "been",
+        "note": "В настоящем am/is/are, в прошедшем was/were; вопросы и отрицания без do."
+      }
+    },
+    {
+      "english": "have",
+      "russian": "иметь",
+      "ipa": "",
+      "explanation": "V1: have; V2: had; V3: had. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I have a car.",
+          "russian": "У меня есть машина."
+        },
+        {
+          "english": "I had a car last year.",
+          "russian": "В прошлом году у меня была машина."
+        },
+        {
+          "english": "I have had this car for years.",
+          "russian": "Эта машина у меня уже много лет."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "have",
+        "past": "had",
+        "participle": "had",
+        "note": ""
+      }
+    },
+    {
+      "english": "do",
+      "russian": "делать",
+      "ipa": "",
+      "explanation": "V1: do; V2: did; V3: done. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I do my homework every day.",
+          "russian": "Я каждый день делаю домашнее задание."
+        },
+        {
+          "english": "I did my homework yesterday.",
+          "russian": "Я вчера сделал домашнее задание."
+        },
+        {
+          "english": "I have done my homework.",
+          "russian": "Я уже сделал домашнее задание."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "do",
+        "past": "did",
+        "participle": "done",
+        "note": ""
+      }
+    },
+    {
+      "english": "go",
+      "russian": "идти; ехать",
+      "ipa": "",
+      "explanation": "V1: go; V2: went; V3: gone. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. Have gone — ушёл и ещё отсутствует; have been to — побывал и вернулся.",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I go to work by bus.",
+          "russian": "Я езжу на работу на автобусе."
+        },
+        {
+          "english": "I went to work early yesterday.",
+          "russian": "Вчера я рано поехал на работу."
+        },
+        {
+          "english": "She has gone home.",
+          "russian": "Она ушла домой (ещё не вернулась)."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "go",
+        "past": "went",
+        "participle": "gone",
+        "note": "Have gone — ушёл и ещё отсутствует; have been to — побывал и вернулся."
+      }
+    },
+    {
+      "english": "get",
+      "russian": "получать; становиться",
+      "ipa": "",
+      "explanation": "V1: get; V2: got; V3: gotten / got. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. В США gotten часто означает получение/изменение; got в have got = иметь.",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I get emails every day.",
+          "russian": "Я ежедневно получаю письма."
+        },
+        {
+          "english": "I got a message yesterday.",
+          "russian": "Вчера я получил сообщение."
+        },
+        {
+          "english": "It has gotten colder.",
+          "russian": "Стало холоднее."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "get",
+        "past": "got",
+        "participle": "gotten / got",
+        "note": "В США gotten часто означает получение/изменение; got в have got = иметь."
+      }
+    },
+    {
+      "english": "make",
+      "russian": "делать; создавать",
+      "ipa": "",
+      "explanation": "V1: make; V2: made; V3: made. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I make coffee every morning.",
+          "russian": "Я каждое утро готовлю кофе."
+        },
+        {
+          "english": "I made coffee this morning.",
+          "russian": "Сегодня утром я приготовил кофе."
+        },
+        {
+          "english": "I have made some coffee.",
+          "russian": "Я приготовил кофе."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "make",
+        "past": "made",
+        "participle": "made",
+        "note": ""
+      }
+    },
+    {
+      "english": "take",
+      "russian": "брать",
+      "ipa": "",
+      "explanation": "V1: take; V2: took; V3: taken. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I take the bus to work.",
+          "russian": "Я езжу на работу на автобусе."
+        },
+        {
+          "english": "I took the wrong bus yesterday.",
+          "russian": "Вчера я сел не на тот автобус."
+        },
+        {
+          "english": "Someone has taken my bag.",
+          "russian": "Кто-то забрал мою сумку."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "take",
+        "past": "took",
+        "participle": "taken",
+        "note": ""
+      }
+    },
+    {
+      "english": "come",
+      "russian": "приходить; приезжать",
+      "ipa": "",
+      "explanation": "V1: come; V2: came; V3: come. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I come here often.",
+          "russian": "Я часто сюда прихожу."
+        },
+        {
+          "english": "I came here yesterday.",
+          "russian": "Я пришёл сюда вчера."
+        },
+        {
+          "english": "He has come back.",
+          "russian": "Он вернулся."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "come",
+        "past": "came",
+        "participle": "come",
+        "note": ""
+      }
+    },
+    {
+      "english": "see",
+      "russian": "видеть",
+      "ipa": "",
+      "explanation": "V1: see; V2: saw; V3: seen. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I see him every week.",
+          "russian": "Я вижу его каждую неделю."
+        },
+        {
+          "english": "I saw him yesterday.",
+          "russian": "Я видел его вчера."
+        },
+        {
+          "english": "I have seen that movie.",
+          "russian": "Я уже видел этот фильм."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "see",
+        "past": "saw",
+        "participle": "seen",
+        "note": ""
+      }
+    },
+    {
+      "english": "know",
+      "russian": "знать",
+      "ipa": "",
+      "explanation": "V1: know; V2: knew; V3: known. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I know the answer.",
+          "russian": "Я знаю ответ."
+        },
+        {
+          "english": "I knew the answer yesterday.",
+          "russian": "Я знал ответ вчера."
+        },
+        {
+          "english": "I have known her for years.",
+          "russian": "Я знаю её уже много лет."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "know",
+        "past": "knew",
+        "participle": "known",
+        "note": ""
+      }
+    },
+    {
+      "english": "think",
+      "russian": "думать; считать",
+      "ipa": "",
+      "explanation": "V1: think; V2: thought; V3: thought. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I think about it often.",
+          "russian": "Я часто об этом думаю."
+        },
+        {
+          "english": "I thought about it yesterday.",
+          "russian": "Я думал об этом вчера."
+        },
+        {
+          "english": "I have thought about your offer.",
+          "russian": "Я обдумал твоё предложение."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "think",
+        "past": "thought",
+        "participle": "thought",
+        "note": ""
+      }
+    },
+    {
+      "english": "say",
+      "russian": "говорить; сказать",
+      "ipa": "",
+      "explanation": "V1: say; V2: said; V3: said. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I say hello every morning.",
+          "russian": "Я здороваюсь каждое утро."
+        },
+        {
+          "english": "She said hello yesterday.",
+          "russian": "Она вчера поздоровалась."
+        },
+        {
+          "english": "He has said enough.",
+          "russian": "Он сказал достаточно."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "say",
+        "past": "said",
+        "participle": "said",
+        "note": ""
+      }
+    },
+    {
+      "english": "tell",
+      "russian": "рассказывать; сообщать",
+      "ipa": "",
+      "explanation": "V1: tell; V2: told; V3: told. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I tell him the truth.",
+          "russian": "Я говорю ему правду."
+        },
+        {
+          "english": "I told him the truth yesterday.",
+          "russian": "Я сказал ему правду вчера."
+        },
+        {
+          "english": "I have told you everything.",
+          "russian": "Я рассказал тебе всё."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "tell",
+        "past": "told",
+        "participle": "told",
+        "note": ""
+      }
+    },
+    {
+      "english": "give",
+      "russian": "давать",
+      "ipa": "",
+      "explanation": "V1: give; V2: gave; V3: given. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I give her a ride every day.",
+          "russian": "Я каждый день её подвожу."
+        },
+        {
+          "english": "I gave her a ride yesterday.",
+          "russian": "Я вчера её подвёз."
+        },
+        {
+          "english": "I have given him the keys.",
+          "russian": "Я отдал ему ключи."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "give",
+        "past": "gave",
+        "participle": "given",
+        "note": ""
+      }
+    },
+    {
+      "english": "find",
+      "russian": "находить",
+      "ipa": "",
+      "explanation": "V1: find; V2: found; V3: found. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I find new words every day.",
+          "russian": "Я каждый день нахожу новые слова."
+        },
+        {
+          "english": "I found my keys yesterday.",
+          "russian": "Я нашёл ключи вчера."
+        },
+        {
+          "english": "I have found a better way.",
+          "russian": "Я нашёл способ получше."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "find",
+        "past": "found",
+        "participle": "found",
+        "note": ""
+      }
+    },
+    {
+      "english": "feel",
+      "russian": "чувствовать",
+      "ipa": "",
+      "explanation": "V1: feel; V2: felt; V3: felt. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I feel better now.",
+          "russian": "Я чувствую себя лучше."
+        },
+        {
+          "english": "I felt tired yesterday.",
+          "russian": "Вчера я чувствовал усталость."
+        },
+        {
+          "english": "I have felt this way before.",
+          "russian": "Я уже испытывал такое чувство."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "feel",
+        "past": "felt",
+        "participle": "felt",
+        "note": ""
+      }
+    },
+    {
+      "english": "leave",
+      "russian": "уходить; оставлять",
+      "ipa": "",
+      "explanation": "V1: leave; V2: left; V3: left. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I leave work at six.",
+          "russian": "Я ухожу с работы в шесть."
+        },
+        {
+          "english": "I left early yesterday.",
+          "russian": "Вчера я ушёл рано."
+        },
+        {
+          "english": "She has left the office.",
+          "russian": "Она ушла из офиса."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "leave",
+        "past": "left",
+        "participle": "left",
+        "note": ""
+      }
+    },
+    {
+      "english": "put",
+      "russian": "класть; ставить",
+      "ipa": "",
+      "explanation": "V1: put; V2: put; V3: put. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I put my keys here every day.",
+          "russian": "Я каждый день кладу ключи сюда."
+        },
+        {
+          "english": "I put them here yesterday.",
+          "russian": "Я положил их сюда вчера."
+        },
+        {
+          "english": "I have put everything away.",
+          "russian": "Я всё убрал на место."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "put",
+        "past": "put",
+        "participle": "put",
+        "note": ""
+      }
+    },
+    {
+      "english": "bring",
+      "russian": "приносить; привозить",
+      "ipa": "",
+      "explanation": "V1: bring; V2: brought; V3: brought. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I bring lunch to work.",
+          "russian": "Я приношу обед на работу."
+        },
+        {
+          "english": "I brought lunch yesterday.",
+          "russian": "Я принёс обед вчера."
+        },
+        {
+          "english": "I have brought your book.",
+          "russian": "Я принёс твою книгу."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "bring",
+        "past": "brought",
+        "participle": "brought",
+        "note": ""
+      }
+    },
+    {
+      "english": "buy",
+      "russian": "покупать",
+      "ipa": "",
+      "explanation": "V1: buy; V2: bought; V3: bought. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I buy coffee here.",
+          "russian": "Я покупаю кофе здесь."
+        },
+        {
+          "english": "I bought coffee yesterday.",
+          "russian": "Я купил кофе вчера."
+        },
+        {
+          "english": "I have bought the tickets.",
+          "russian": "Я купил билеты."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "buy",
+        "past": "bought",
+        "participle": "bought",
+        "note": ""
+      }
+    },
+    {
+      "english": "meet",
+      "russian": "встречать; знакомиться",
+      "ipa": "",
+      "explanation": "V1: meet; V2: met; V3: met. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I meet friends on Fridays.",
+          "russian": "Я встречаюсь с друзьями по пятницам."
+        },
+        {
+          "english": "I met her yesterday.",
+          "russian": "Я встретил её вчера."
+        },
+        {
+          "english": "I have met him before.",
+          "russian": "Я уже с ним встречался."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "meet",
+        "past": "met",
+        "participle": "met",
+        "note": ""
+      }
+    },
+    {
+      "english": "run",
+      "russian": "бежать; бегать",
+      "ipa": "",
+      "explanation": "V1: run; V2: ran; V3: run. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I run every morning.",
+          "russian": "Я бегаю каждое утро."
+        },
+        {
+          "english": "I ran five miles yesterday.",
+          "russian": "Вчера я пробежал пять миль."
+        },
+        {
+          "english": "I have run this race before.",
+          "russian": "Я уже участвовал в этом забеге."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "run",
+        "past": "ran",
+        "participle": "run",
+        "note": ""
+      }
+    },
+    {
+      "english": "eat",
+      "russian": "есть",
+      "ipa": "",
+      "explanation": "V1: eat; V2: ate; V3: eaten. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I eat breakfast at eight.",
+          "russian": "Я завтракаю в восемь."
+        },
+        {
+          "english": "I ate breakfast early yesterday.",
+          "russian": "Вчера я позавтракал рано."
+        },
+        {
+          "english": "I have already eaten.",
+          "russian": "Я уже поел."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "eat",
+        "past": "ate",
+        "participle": "eaten",
+        "note": ""
+      }
+    },
+    {
+      "english": "drink",
+      "russian": "пить",
+      "ipa": "",
+      "explanation": "V1: drink; V2: drank; V3: drunk. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I drink water every day.",
+          "russian": "Я каждый день пью воду."
+        },
+        {
+          "english": "I drank some water yesterday.",
+          "russian": "Вчера я выпил немного воды."
+        },
+        {
+          "english": "I have drunk all the water.",
+          "russian": "Я выпил всю воду."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "drink",
+        "past": "drank",
+        "participle": "drunk",
+        "note": ""
+      }
+    },
+    {
+      "english": "sleep",
+      "russian": "спать",
+      "ipa": "",
+      "explanation": "V1: sleep; V2: slept; V3: slept. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I sleep eight hours a night.",
+          "russian": "Я сплю восемь часов за ночь."
+        },
+        {
+          "english": "I slept badly last night.",
+          "russian": "Прошлой ночью я плохо спал."
+        },
+        {
+          "english": "I have slept enough.",
+          "russian": "Я выспался."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "sleep",
+        "past": "slept",
+        "participle": "slept",
+        "note": ""
+      }
+    },
+    {
+      "english": "read",
+      "russian": "читать",
+      "ipa": "",
+      "explanation": "V1: read; V2: read; V3: read. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. Написание одинаковое, V1 произносится /riːd/, V2/V3 /rɛd/.",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I read books every day.",
+          "russian": "Я читаю книги каждый день."
+        },
+        {
+          "english": "I read that book last year.",
+          "russian": "Я прочитал эту книгу в прошлом году."
+        },
+        {
+          "english": "I have read that book.",
+          "russian": "Я уже читал эту книгу."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "read",
+        "past": "read",
+        "participle": "read",
+        "note": "Написание одинаковое, V1 произносится /riːd/, V2/V3 /rɛd/."
+      }
+    },
+    {
+      "english": "write",
+      "russian": "писать",
+      "ipa": "",
+      "explanation": "V1: write; V2: wrote; V3: written. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I write notes every day.",
+          "russian": "Я каждый день пишу заметки."
+        },
+        {
+          "english": "I wrote a note yesterday.",
+          "russian": "Вчера я написал заметку."
+        },
+        {
+          "english": "I have written the report.",
+          "russian": "Я написал отчёт."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "write",
+        "past": "wrote",
+        "participle": "written",
+        "note": ""
+      }
+    },
+    {
+      "english": "speak",
+      "russian": "говорить",
+      "ipa": "",
+      "explanation": "V1: speak; V2: spoke; V3: spoken. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I speak English at work.",
+          "russian": "На работе я говорю по-английски."
+        },
+        {
+          "english": "I spoke to him yesterday.",
+          "russian": "Я поговорил с ним вчера."
+        },
+        {
+          "english": "I have spoken to the manager.",
+          "russian": "Я поговорил с менеджером."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "speak",
+        "past": "spoke",
+        "participle": "spoken",
+        "note": ""
+      }
+    },
+    {
+      "english": "hear",
+      "russian": "слышать",
+      "ipa": "",
+      "explanation": "V1: hear; V2: heard; V3: heard. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I hear traffic every morning.",
+          "russian": "Я каждое утро слышу шум машин."
+        },
+        {
+          "english": "I heard a noise last night.",
+          "russian": "Прошлой ночью я услышал шум."
+        },
+        {
+          "english": "I have heard that story before.",
+          "russian": "Я уже слышал эту историю."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "hear",
+        "past": "heard",
+        "participle": "heard",
+        "note": ""
+      }
+    },
+    {
+      "english": "understand",
+      "russian": "понимать",
+      "ipa": "",
+      "explanation": "V1: understand; V2: understood; V3: understood. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I understand the question.",
+          "russian": "Я понимаю вопрос."
+        },
+        {
+          "english": "I understood the question yesterday.",
+          "russian": "Я понял вопрос вчера."
+        },
+        {
+          "english": "I have understood the main idea.",
+          "russian": "Я понял основную мысль."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "understand",
+        "past": "understood",
+        "participle": "understood",
+        "note": ""
+      }
+    },
+    {
+      "english": "forget",
+      "russian": "забывать",
+      "ipa": "",
+      "explanation": "V1: forget; V2: forgot; V3: forgotten. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I sometimes forget names.",
+          "russian": "Я иногда забываю имена."
+        },
+        {
+          "english": "I forgot my keys yesterday.",
+          "russian": "Вчера я забыл ключи."
+        },
+        {
+          "english": "I have forgotten his name.",
+          "russian": "Я забыл его имя."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "forget",
+        "past": "forgot",
+        "participle": "forgotten",
+        "note": ""
+      }
+    },
+    {
+      "english": "begin",
+      "russian": "начинать",
+      "ipa": "",
+      "explanation": "V1: begin; V2: began; V3: begun. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I begin work at nine.",
+          "russian": "Я начинаю работу в девять."
+        },
+        {
+          "english": "I began work early yesterday.",
+          "russian": "Вчера я начал работать рано."
+        },
+        {
+          "english": "The meeting has begun.",
+          "russian": "Совещание началось."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "begin",
+        "past": "began",
+        "participle": "begun",
+        "note": ""
+      }
+    },
+    {
+      "english": "break",
+      "russian": "ломать",
+      "ipa": "",
+      "explanation": "V1: break; V2: broke; V3: broken. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I sometimes break things.",
+          "russian": "Я иногда что-нибудь ломаю."
+        },
+        {
+          "english": "I broke my phone yesterday.",
+          "russian": "Я вчера сломал телефон."
+        },
+        {
+          "english": "I have broken my glasses.",
+          "russian": "Я сломал очки."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "break",
+        "past": "broke",
+        "participle": "broken",
+        "note": ""
+      }
+    },
+    {
+      "english": "drive",
+      "russian": "водить; ехать",
+      "ipa": "",
+      "explanation": "V1: drive; V2: drove; V3: driven. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I drive to work every day.",
+          "russian": "Я каждый день езжу на работу на машине."
+        },
+        {
+          "english": "I drove home yesterday.",
+          "russian": "Я вчера поехал домой на машине."
+        },
+        {
+          "english": "I have driven this car before.",
+          "russian": "Я уже водил эту машину."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "drive",
+        "past": "drove",
+        "participle": "driven",
+        "note": ""
+      }
+    },
+    {
+      "english": "choose",
+      "russian": "выбирать",
+      "ipa": "",
+      "explanation": "V1: choose; V2: chose; V3: chosen. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I choose my clothes carefully.",
+          "russian": "Я тщательно выбираю одежду."
+        },
+        {
+          "english": "I chose the blue shirt yesterday.",
+          "russian": "Вчера я выбрал синюю рубашку."
+        },
+        {
+          "english": "I have chosen a new job.",
+          "russian": "Я выбрал новую работу."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "choose",
+        "past": "chose",
+        "participle": "chosen",
+        "note": ""
+      }
+    },
+    {
+      "english": "keep",
+      "russian": "держать; сохранять",
+      "ipa": "",
+      "explanation": "V1: keep; V2: kept; V3: kept. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I keep my keys in my pocket.",
+          "russian": "Я держу ключи в кармане."
+        },
+        {
+          "english": "I kept the receipt yesterday.",
+          "russian": "Вчера я сохранил чек."
+        },
+        {
+          "english": "I have kept your letter.",
+          "russian": "Я сохранил твоё письмо."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "keep",
+        "past": "kept",
+        "participle": "kept",
+        "note": ""
+      }
+    },
+    {
+      "english": "lose",
+      "russian": "терять; проигрывать",
+      "ipa": "",
+      "explanation": "V1: lose; V2: lost; V3: lost. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I sometimes lose my keys.",
+          "russian": "Я иногда теряю ключи."
+        },
+        {
+          "english": "I lost my keys yesterday.",
+          "russian": "Я вчера потерял ключи."
+        },
+        {
+          "english": "I have lost my wallet.",
+          "russian": "Я потерял кошелёк."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "lose",
+        "past": "lost",
+        "participle": "lost",
+        "note": ""
+      }
+    },
+    {
+      "english": "pay",
+      "russian": "платить",
+      "ipa": "",
+      "explanation": "V1: pay; V2: paid; V3: paid. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I pay by card.",
+          "russian": "Я плачу картой."
+        },
+        {
+          "english": "I paid by card yesterday.",
+          "russian": "Вчера я заплатил картой."
+        },
+        {
+          "english": "I have paid the bill.",
+          "russian": "Я оплатил счёт."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "pay",
+        "past": "paid",
+        "participle": "paid",
+        "note": ""
+      }
+    },
+    {
+      "english": "send",
+      "russian": "отправлять",
+      "ipa": "",
+      "explanation": "V1: send; V2: sent; V3: sent. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I send emails every day.",
+          "russian": "Я каждый день отправляю письма."
+        },
+        {
+          "english": "I sent an email yesterday.",
+          "russian": "Вчера я отправил письмо."
+        },
+        {
+          "english": "I have sent the file.",
+          "russian": "Я отправил файл."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "send",
+        "past": "sent",
+        "participle": "sent",
+        "note": ""
+      }
+    },
+    {
+      "english": "spend",
+      "russian": "тратить; проводить время",
+      "ipa": "",
+      "explanation": "V1: spend; V2: spent; V3: spent. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I spend time with my family.",
+          "russian": "Я провожу время с семьёй."
+        },
+        {
+          "english": "I spent the day at home yesterday.",
+          "russian": "Вчера я провёл день дома."
+        },
+        {
+          "english": "I have spent all my money.",
+          "russian": "Я потратил все деньги."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "spend",
+        "past": "spent",
+        "participle": "spent",
+        "note": ""
+      }
+    },
+    {
+      "english": "stand",
+      "russian": "стоять",
+      "ipa": "",
+      "explanation": "V1: stand; V2: stood; V3: stood. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I stand near the door.",
+          "russian": "Я стою у двери."
+        },
+        {
+          "english": "I stood there yesterday.",
+          "russian": "Я стоял там вчера."
+        },
+        {
+          "english": "I have stood here before.",
+          "russian": "Я уже стоял здесь раньше."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "stand",
+        "past": "stood",
+        "participle": "stood",
+        "note": ""
+      }
+    },
+    {
+      "english": "sit",
+      "russian": "сидеть",
+      "ipa": "",
+      "explanation": "V1: sit; V2: sat; V3: sat. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I sit by the window.",
+          "russian": "Я сижу у окна."
+        },
+        {
+          "english": "I sat there yesterday.",
+          "russian": "Я сидел там вчера."
+        },
+        {
+          "english": "I have sat in this seat before.",
+          "russian": "Я уже сидел на этом месте."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "sit",
+        "past": "sat",
+        "participle": "sat",
+        "note": ""
+      }
+    },
+    {
+      "english": "wear",
+      "russian": "носить одежду",
+      "ipa": "",
+      "explanation": "V1: wear; V2: wore; V3: worn. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I wear jeans every day.",
+          "russian": "Я ношу джинсы каждый день."
+        },
+        {
+          "english": "I wore a jacket yesterday.",
+          "russian": "Вчера я был в куртке."
+        },
+        {
+          "english": "I have worn this shirt before.",
+          "russian": "Я уже надевал эту рубашку."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "wear",
+        "past": "wore",
+        "participle": "worn",
+        "note": ""
+      }
+    },
+    {
+      "english": "win",
+      "russian": "побеждать; выигрывать",
+      "ipa": "",
+      "explanation": "V1: win; V2: won; V3: won. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I often win at chess.",
+          "russian": "Я часто выигрываю в шахматы."
+        },
+        {
+          "english": "I won the game yesterday.",
+          "russian": "Я вчера выиграл игру."
+        },
+        {
+          "english": "We have won the match.",
+          "russian": "Мы выиграли матч."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "win",
+        "past": "won",
+        "participle": "won",
+        "note": ""
+      }
+    },
+    {
+      "english": "build",
+      "russian": "строить",
+      "ipa": "",
+      "explanation": "V1: build; V2: built; V3: built. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I build models at home.",
+          "russian": "Я собираю модели дома."
+        },
+        {
+          "english": "They built a house last year.",
+          "russian": "Они построили дом в прошлом году."
+        },
+        {
+          "english": "They have built a new bridge.",
+          "russian": "Они построили новый мост."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "build",
+        "past": "built",
+        "participle": "built",
+        "note": ""
+      }
+    },
+    {
+      "english": "fall",
+      "russian": "падать",
+      "ipa": "",
+      "explanation": "V1: fall; V2: fell; V3: fallen. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "Leaves fall in autumn.",
+          "russian": "Листья падают осенью."
+        },
+        {
+          "english": "I fell yesterday.",
+          "russian": "Я упал вчера."
+        },
+        {
+          "english": "The temperature has fallen.",
+          "russian": "Температура снизилась."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "fall",
+        "past": "fell",
+        "participle": "fallen",
+        "note": ""
+      }
+    },
+    {
+      "english": "catch",
+      "russian": "ловить; успевать",
+      "ipa": "",
+      "explanation": "V1: catch; V2: caught; V3: caught. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I catch the bus at eight.",
+          "russian": "Я сажусь на автобус в восемь."
+        },
+        {
+          "english": "I caught the bus yesterday.",
+          "russian": "Вчера я успел на автобус."
+        },
+        {
+          "english": "I have caught a cold.",
+          "russian": "Я простудился."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "catch",
+        "past": "caught",
+        "participle": "caught",
+        "note": ""
+      }
+    },
+    {
+      "english": "teach",
+      "russian": "учить; преподавать",
+      "ipa": "",
+      "explanation": "V1: teach; V2: taught; V3: taught. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I teach English.",
+          "russian": "Я преподаю английский."
+        },
+        {
+          "english": "I taught English last year.",
+          "russian": "Я преподавал английский в прошлом году."
+        },
+        {
+          "english": "I have taught this class before.",
+          "russian": "Я уже преподавал этому классу."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "teach",
+        "past": "taught",
+        "participle": "taught",
+        "note": ""
+      }
+    },
+    {
+      "english": "hold",
+      "russian": "держать",
+      "ipa": "",
+      "explanation": "V1: hold; V2: held; V3: held. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I hold the door for people.",
+          "russian": "Я придерживаю дверь для людей."
+        },
+        {
+          "english": "I held the door yesterday.",
+          "russian": "Вчера я придержал дверь."
+        },
+        {
+          "english": "I have held that position before.",
+          "russian": "Я уже занимал эту должность."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "hold",
+        "past": "held",
+        "participle": "held",
+        "note": ""
+      }
+    },
+    {
+      "english": "become",
+      "russian": "становиться",
+      "ipa": "",
+      "explanation": "V1: become; V2: became; V3: become. V1 — базовая форма (Present Simple, после will/can/did); V2 — утвердительный Past Simple; V3 — после have/has/had и в пассиве. ",
+      "context": "",
+      "context_translation": "",
+      "examples": [
+        {
+          "english": "I become nervous before tests.",
+          "russian": "Я начинаю нервничать перед тестами."
+        },
+        {
+          "english": "I became nervous yesterday.",
+          "russian": "Вчера я занервничал."
+        },
+        {
+          "english": "She has become more confident.",
+          "russian": "Она стала увереннее."
+        }
+      ],
+      "level": "A2",
+      "type": "word",
+      "register": "neutral",
+      "source": "Учебная подборка Street English",
+      "tags": [
+        "irregular-verb"
+      ],
+      "verb": {
+        "base": "become",
+        "past": "became",
+        "participle": "become",
+        "note": ""
+      }
+    }
+  ]
+}
