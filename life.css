@@ -11,7 +11,6 @@ button.skin:disabled{opacity:.62}
 .home-tile:nth-child(4n+1) b,.home-tile:nth-child(4n) b{color:var(--sea)}
 .home-tile{min-height:77px}
 .poster{position:relative;isolation:isolate;overflow:hidden;background:none}
-.poster:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#150d2afa,transparent 95%),url(splash.jpg) center bottom/max(116%,420px) auto;filter:hue-rotate(var(--hue))}
 .poster i,.won b,.episode small,ins,[data-star]{color:var(--sea)}
 .episode{display:flex;align-items:center;text-align:left;justify-content:space-between;background:var(--box);gap:8px}
 .episode small{white-space:nowrap}.bubble{padding:10px 14px;margin:12px 0 12px 18%;background:var(--glow);border-radius:16px;text-align:right}
@@ -31,3 +30,27 @@ audio{max-width:100%;margin-top:10px}
 .map [aria-pressed=true] b{background:var(--accent)}
 .missions{margin:8px 0 0}.missions summary{padding:10px 0;font-size:15px}
 .trophies small{font-size:12px}
+[data-theme="0"]{--scene:0.23%}
+[data-theme="1"]{--scene:25.04%}
+[data-theme="2"]{--scene:49.92%}
+[data-theme="3"]{--scene:74.95%}
+[data-theme="4"]{--scene:99.74%}
+.poster{min-height:clamp(170px,41vw,265px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:16px}
+.poster:before,.skin:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#100d21e8,#170c2040 60%,transparent),url(scenes.webp) 77% var(--scene)/auto 510% no-repeat;background-color:var(--box)}
+button.skin{isolation:isolate;position:relative;overflow:hidden;text-align:left;min-height:100px;background:var(--box);color:white;text-shadow:0 2px 6px black}
+.skin:before{background-size:100% 100%,100% 510%}
+button.skin:disabled{opacity:.74}
+.poster h2{font-size:clamp(36px,9vw,54px)}
+.gaHero{padding:18px;border-radius:20px;margin:12px 0;background:linear-gradient(125deg,var(--glow),var(--box))}
+.gaHero h2,.gaInfo h2{margin:8px 0}
+.gaHero .episode small{white-space:normal;text-align:right}
+.gaRow{display:flex;gap:8px;align-items:stretch;margin-bottom:12px}
+.gaRow button{flex:auto;font-size:14px}
+.gaLink small,.gaEx small{display:block;white-space:normal;margin-top:3px;font-size:14px;font-weight:400}
+.gaLink b,.gaRule,.gaInfo>b{color:var(--sea)}
+.gaInfo{margin:18px 0;overflow-wrap:anywhere}
+.gaRule,.gaTrap{background:var(--box);border-left:3px solid currentColor;padding:12px 15px;margin:14px 0;border-radius:0 12px 12px 0}
+.gaTrap{border-color:var(--accent)}.gaTrap b{color:var(--accent)}
+.gaEx{padding:12px 0;overflow:auto;border-bottom:1px solid var(--line)}
+.gaEx button{float:right;margin-left:10px}
+#guideList h3{margin-top:20px}
