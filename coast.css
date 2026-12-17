@@ -1,0 +1,33 @@
+.map{background:linear-gradient(#1515371a,#10153838),url(bay.webp) center/100% 100%;height:auto;aspect-ratio:1.28;border:1px solid #ffc89c88;box-shadow:inset 0 0 32px #170e3680}
+.map button{border:0;min-height:44px}
+.map button b{display:grid;place-items:center;min-width:45px;padding:2px;background:#100e2af7;border-color:#76ffec;color:white;font-size:12px}
+.map [aria-pressed=true] b{background:#ffbc83;color:#231032;border-color:white;box-shadow:0 0 0 5px #fc558799,0 3px 12px #29182e}
+.map small{font-size:11px;padding:3px 6px}
+.coast .daily,.tabs17{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.tabs17 button{padding:9px 5px;flex:auto;font-size:clamp(11px,3vw,14px)}
+.tabs17 button[aria-pressed=true]{border-color:#f6a689;color:#ffcba4;background:#462844}
+.coast .episode{text-align:left;gap:5px}
+.coast .episode small{white-space:nowrap}
+.album>div{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.album button,.unknown{background:#09172a;border:1px solid #dbb579;border-radius:12px;overflow:hidden;padding:0 0 9px;font-size:14px;color:#ffe1ad}
+.unknown{display:grid;place-items:center;min-height:88px;font:bold italic 33px Georgia;color:#bf9e86;border-color:#66526b;background:repeating-linear-gradient(45deg,#211e35,#211e35 6px,#29253f 7px)}
+.portrait{aspect-ratio:1;background-repeat:no-repeat;margin-bottom:8px}
+dialog.meet{width:min(92vw,380px);max-height:90dvh;border:3px double #f9cd86;background:#091628;color:#fff0d6;border-radius:17px;padding:0;overflow:auto;overscroll-behavior:contain}
+.meet::backdrop{background:#080420de;backdrop-filter:blur(6px)}
+.meet header{display:flex;position:static;align-items:center;justify-content:space-between;gap:2px;padding:6px 12px;background:#091628;color:#ffdc99;font-size:10px;letter-spacing:1.5px}
+.meet header button{font-size:23px;background:transparent;color:#ffe4ae;border:0;padding:5px 10px}
+.meet section{padding:10px 18px 20px;line-height:1.45}
+.meet h2{color:#ffe1aa;font:bold italic 32px/1.05 Georgia;margin:9px 0 12px}
+.meet small{letter-spacing:2px;color:#ff96a0}
+.meet details{font-size:14px;margin:6px 0 10px;color:#e3ddde}
+.meet summary{color:#cdc3df}
+.meet .voice17{padding:4px 0;color:#89ffda;font-size:18px;text-align:left;background:none;border:none}
+.meet .bubble{text-align:left;padding:10px;margin:10px 0}
+.meet .portrait{width:min(100%,44dvh);margin:auto}
+body:has(.meet[open]){overflow:hidden}
+.meet .keepsake{text-align:center;background:linear-gradient(165deg,#17263b,#071321 40%);border-top:1px solid #b99059}
+.keepsake h2{font-size:clamp(30px,9vw,42px);letter-spacing:-1.6px;transform:rotate(-3deg);text-shadow:1px 3px #a52e55}
+.keepsake b{color:#ffb996}
+.keepsake p{font:17px/1.35 Georgia,serif}
+.keepsake .voice17{font:bold italic 21px Georgia;text-align:center}
+.meet header button{min-height:36px}

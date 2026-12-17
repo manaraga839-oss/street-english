@@ -167,32 +167,20 @@ function saveLife(l,then,active=true,changes={}){
 }
 function awardList(l,r){
  const n=l.paths.filter(Boolean).length,visits=l.paths.filter(x=>x===3).length,top=Math.max(0,...l.exams.map(x=>x.score))
- const rows=[['Первые шаги',data.log.length,1],['В ритме',data.log.length,25],['Сотня',data.log.length,100],['На связи',Math.max(l.best,r.record),3],['Неделя',Math.max(l.best,r.record),7],['Первая сцена',n,1],['Свой в городе',n,5],['Полпути',n,15],['Все районы',n,30],['Другой путь',visits,1],['Обе стороны',visits,30],['Слух',l.dict,1],['Диктор',l.dict,10],['Стенограф',l.dict,50],['Конструктор',l.order,5],['Свободная речь',l.spoken,10],['Первый экзамен',l.exams.length,1],['Сессия',l.exams.length,5],['Зачёт',top,16],['Без ошибок',top,20],['Глаголы',data.practice.filter(e=>e.kind==='verbs'&&e.known).length,10],['Ночной город',r.open,50],['Побережье',r.open,150],['Заповедник',r.open,300],['Неон',r.open,600]]
+ const rows=[['Первые шаги',data.log.length,1],['В ритме',data.log.length,25],['Сотня',data.log.length,100],['На связи',Math.max(l.best,r.record),3],['Неделя',Math.max(l.best,r.record),7],['Первая сцена',n,1],['Свой в городе',n,5],['15 историй',n,15],['30 историй',n,30],['Другой путь',visits,1],['Обе стороны',visits,30],['Слух',l.dict,1],['Диктор',l.dict,10],['Стенограф',l.dict,50],['Конструктор',l.order,5],['Свободная речь',l.spoken,10],['Первый экзамен',l.exams.length,1],['Сессия',l.exams.length,5],['Зачёт',top,16],['Без ошибок',top,20],['Глаголы',data.practice.filter(e=>e.kind==='verbs'&&e.known).length,10],['Ночной город',r.open,50],['Побережье',r.open,150],['Заповедник',r.open,300],['Неон',r.open,600]]
  const units=rows.map((_,i)=>i<3?'оценок':i<5?'дней подряд':i<9?'историй':i<11?'историй с обеими ветками':i<14?'верных фраз в диктанте':i===14?'собранных фраз':i===15?'ответов в Real English':i<18?'экзаменов':i<20?'баллов за экзамен':i===20?'верных ответов по глаголам':'XP')
  return rows.map(([name,value,goal],i)=>({name,value,goal,unit:units[i],won:value>=goal,icon:[...'★◆♜☼☽✦✈◐♛↺∞♫♬✎▦☏⚑♟♦♕✓☾≈♧♥'][i]}))
 }
 function profile12(){
  const l=state12(),r=rank12(l),list=awardList(l,r)
  view.insertAdjacentHTML('afterbegin',`<div class="passport"><div class="tag">УРОВЕНЬ ${r.level} · ${r.xp} XP</div><h2>${['Tourist','Local','Street Smart','Hustler','Vice Legend','City Icon'][[5,10,20,30,50].filter(t=>r.level>=t).length]}</h2>Серия · ${r.streak} дн. · Рекорд ${r.record} &nbsp; / &nbsp; Награды · ${list.filter(a=>a.won).length}/25<progress value="${r.xp%250}" max="250"></progress></div>
- <details class="panel"><summary>Достижения · 25</summary><div class="trophies">${list.map(a=>`<div class="${a.won?'won':''}"><b>${a.icon}</b>${a.name}<small>${a.won?'✓ '+a.goal:a.value+' / '+a.goal} ${a.unit}</small></div>`).join('')}</div><small>Считаются оценки, дни подряд, пройденные сюжеты, обе ветки, верные ответы, экзамены и XP.</small></details>
+ <details class="panel"><summary>Достижения · 25</summary>${guestAlbum()}<div class="trophies">${list.map(a=>`<div class="${a.won?'won':''}"><b>${a.icon}</b>${a.name}<small>${a.won?'✓ '+a.goal:a.value+' / '+a.goal} ${a.unit}</small></div>`).join('')}</div><small>Считаются оценки, дни подряд, пройденные сюжеты, обе ветки, верные ответы, экзамены и XP.</small></details>
  <details id="themes" class="panel"><summary>Оформление · ${themes[l.theme]}</summary>${themes.map((name,i)=>`<button class="full skin" data-theme="${i}" data-skin="${i}" ${r.open<prices[i]?'disabled':''}>${name} · ${r.open<prices[i]?prices[i]+' XP':l.theme===i?'✓':'Выбрать'}</button>`).join('')}</details>`)
+ all('[data-guest]',b=>b.onclick=()=>guestWindow(+b.dataset.guest,true))
  all('[data-skin]',b=>b.onclick=()=>{l.theme=+b.dataset.skin;saveLife(l,()=>{render();$('#themes').open=true},false)})
 }
 function openZone(i,open=rank12().open){
- return open>=gates[i]||cityState(data.city)[i]||state12().paths.slice(i*5,i*5+5).some(Boolean)
-}
-function mapMenu(){
- const l=state12(),r=rank12(l)
- all('[data-zone]',b=>{
- const i=+b.dataset.zone,count=l.paths.slice(i*5,i*5+5).filter(Boolean).length
- b.querySelector('b').textContent=openZone(i,r.open)?(count===5?'✓':count+'/5'):'◇'
- })
- const card=$('.map').nextElementSibling
- if(!openZone(zone,r.open)){
- card.innerHTML=`<h2>${stories[zone][0]}</h2>До открытия ещё ${gates[zone]-r.open} XP.<progress max="${gates[zone]}" value="${r.open}"></progress><p>За первый финал каждой истории даётся 50 XP.</p><button class="sun full" data-go="study">Тренировка</button>`;links();return
- }
- card.insertAdjacentHTML('beforebegin',`<div class="daily"><h3>${stories[zone][0]}</h3><span>${r.xp} XP</span></div>${encounters.slice(zone*5,zone*5+5).map((s,i)=>`<button data-ep="${zone*5+i}" class="full episode"><b>0${i+1} &nbsp; ${s[0]}</b><small>${['+50 XP','✓ 1/2','✓ 1/2','✓ 2/2'][l.paths[zone*5+i]]}</small></button>`).join('')}<h3>Классический диалог</h3>`)
- all('[data-ep]',b=>b.onclick=()=>{scene={ep:+b.dataset.ep};city();scrollTo(0,0)})
+ return open>=gates[i]||cityState(data.city)[i]||districtIds(i).some(id=>state12().paths[id])
 }
 function addPhrase(b,en,ru,collectionName,explanation='',context=''){
  const c=normalize({english:en,russian:ru,explanation,context},collectionName)

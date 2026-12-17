@@ -7,7 +7,7 @@ function home(){
  const a=reviewLists(),n=scoped().filter(c=>!srs(c)).length,done=state12().paths.filter(Boolean).length
  const {xp,streak}=rank12()
  view.innerHTML=`<div class="poster"><div class="badge">СЕРИЯ · ${streak} ДН. &nbsp; / &nbsp; УР. ${1+Math.floor(xp/250)} · ${xp} XP</div>
- <h2>Street<br><i>Stories</i></h2><button class="sun" data-go="city">Карта города · ${done}/30 →</button></div>
+ <h2>Street<br><i>Stories</i></h2><button class="sun" data-go="city">Карта города · ${done}/90 →</button></div>
  ${mission12().html}
  <button class="sun full" data-go="${a.late.length||n?'study':'recall'}">${a.late.length?'Тренировка · повторить '+a.late.length:n?'Тренировка · новые слова ('+n+')':'Вспомнить всё'} →</button>
  <div class="daily"><h3>Практика</h3>${modeSelect()}</div>
@@ -24,7 +24,7 @@ function viceRender(){if(tab==='questions')Questions.menu();if(tab==='guide')sho
  
  document.body.classList.toggle('profile',tab==='profile')
  if(tab==='profile'){
- view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.6 · Street Talk</p>`;links();profile12()
+ view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.7 · Street Stories</p>`;links();profile12()
  }
  if(tab==='city')city()
  if(tab==='groups'&&manageGroup===null)mergePanel()
@@ -146,11 +146,11 @@ const stories=[
 ["How long do you need the board for?","На сколько тебе нужна доска?","Just for an hour.","In an hour.","For — длительность. In an hour — через час."],
 ["Want a locker for your things?","Нужен шкафчик для вещей?","Yes, please. How much is it?","Yes, how many is it?","How much спрашивает о цене."],
 ["Five bucks. Cash or card?","Пять баксов. Наличные или карта?","I'll pay by card.","I'll pay on card.","By card — картой. In cash — наличными."]],
-['Downtown','Последний автобус','Лео',54,34,
+['Downtown','Последний автобус','Лео',47,30,
 ["Where are you headed?","Куда направляешься?","I'm heading downtown.","I got here yesterday.","Head downtown — ехать в центр."],
 ["The express just left. Can you wait?","Экспресс только что уехал. Можешь подождать?","Sure. When's the next one?","No, I left yesterday.","The next one заменяет the next bus."],
 ["In ten minutes. Do you need a ticket?","Через десять минут. Нужен билет?","No, I've got a pass.","No, I am a pass.","I've got — у меня есть. A pass — проездной."]],
-['Neon Mile','У входа в клуб','Джей',81,17,
+['Neon Mile','У входа в клуб','Джей',83,22,
 ["Are you on the list?","Ты в списке?","Yes, under Alex.","Yes, beneath the table.","Under Alex — на имя Алекс."],
 ["Can I see your ID?","Покажешь удостоверение личности?","Sure, here you go.","Sure, I saw yours.","Here you go говорят, когда что-то передают."],
 ["Your friends are upstairs. Enjoy the show!","Друзья наверху. Хорошего концерта!","Thanks, I'll head up.","Thanks, I'll go downstairs.","Head up — подняться. Downstairs — вниз."]],
@@ -158,27 +158,23 @@ const stories=[
 ["Have you ever been on an airboat?","Ты когда-нибудь катался на аэролодке?","No, it's my first time.","No, I'm first time.","It's my first time — я впервые."],
 ["Put your life jacket on, please.","Надень спасательный жилет, пожалуйста.","How do I fasten it?","How do I faster it?","Fasten — застегнуть. Faster — быстрее."],
 ["Like this. Ready to go?","Вот так. Готов отправляться?","All set!","All day long!","All set — всё готово."]],
-['Gellhorn','Потерянный телефон','Руби',49,81,
+['Gellhorn','Потерянный телефон','Руби',49,76,
 ["What did you lose at the fair?","Что ты потерял на ярмарке?","I lost my phone.","I lose it yesterday.","Lost — прошедшая форма lose."],
 ["Where did you last see it?","Где ты видел его в последний раз?","By the Ferris wheel.","During the Ferris wheel.","By здесь означает рядом с."],
 ["Is this yours?","Это твоё?","Yes, that's mine!","Yes, that's my!","Mine употребляется самостоятельно, my — перед существительным."]],
-['Marina','На заправке','Сэм',80,59,
+['Marina','На заправке','Сэм',83,70,
 ["Filling up or just grabbing a drink?","Заправляешься или просто зашёл за напитком?","Just a drink, thanks.","I drank it yesterday.","Grab a drink — взять что-нибудь попить."],
 ["We're out of cola. How about iced tea?","Кола закончилась. Как насчёт холодного чая?","Sounds good. How much?","Sounds good. How old?","We're out of — у нас закончилось."],
 ["Two dollars. Need a receipt?","Два доллара. Нужен чек?","No, thanks. Keep the change.","No, thanks. Stay the change.","Keep the change — сдачи не надо."]]]
 function city(){if(scene?.ep!==undefined)return episode();
  const scores=cityState(data.city),s=stories[zone]
  if(!scene){
- view.innerHTML=`<div class="daily"><h2>Street Stories</h2><span>${state12().paths.filter(Boolean).length} / 30</span></div>
- <div class="map"><svg viewBox="0 0 360 280" preserveAspectRatio="none" aria-hidden="true">
- <defs><pattern id="grid" width="23" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-27)"><rect width="23" height="13" fill="#373055" stroke="#67507b" stroke-width="1"/></pattern></defs>
- <path fill="url(#grid)" stroke="#ff927d" stroke-width="2" d="M-5 0H224L215 41 240 72 211 135 151 148 126 197 91 208 81 280H-5Z M113 280L154 170 222 155 243 192 219 281Z M275 -3L251 61 277 105 249 158 283 209 316 184 307 127 342 67 328 -5Z"/>
- <path fill="none" stroke="#f8b88b" stroke-width="3" d="M0 140Q90 135 85 60T200 96L288 46 279 150Q288 192 177 226L46 171 38 281M189 0L191 99 68 180"/>
- <path fill="none" stroke="#69ecdb" stroke-dasharray="4 5" d="M124 280Q122 136 230 142T231 0M350 269L322 149 360 85"/></svg>
+ view.innerHTML=`<div class="daily"><h2>Street Stories</h2><span>${state12().paths.filter(Boolean).length} / 90</span></div>
+ <div class="map">
  ${stories.map(([name,,,x,y],i)=>`<button aria-pressed="${zone===i}" data-zone="${i}" style="left:${x}%;top:${y}%"><b>${scores[i]?'✓':'0'+(i+1)}</b><small>${name}</small></button>`).join('')}</div>
  <div class="panel"><div class="tag">${s[0]} · ${s[2]}</div><h2>${s[1]}</h2><p>${scores[zone]?'История пройдена':'3 реплики · +50 XP за первое прохождение'}</p><button class="full sun" id="startStory">${scores[zone]?'Сыграть снова':'Начать диалог'} →</button></div>`
- mapMenu();all('[data-zone]',b=>b.onclick=()=>{zone=+b.dataset.zone;city()})
- $('#startStory').onclick=()=>{scene={i:0,errors:0};city()};return
+ coastMenu();all('[data-zone]',b=>b.onclick=()=>{coastFilter=0;zone=+b.dataset.zone;city()})
+ if($('#startStory'))$('#startStory').onclick=()=>{scene={i:0,errors:0};city()};return
  }
  const q=s[5+scene.i]
  view.innerHTML=`<button id="leave">‹ Карта</button><div class="panel"><div class="tag">${s[0]} / ${s[2]} · ${scene.i+1} из 3</div><h2>${q[0]}</h2><button data-sound="${esc(q[0])}">▷ Слушать</button><details><summary>Перевод</summary>${q[1]}</details>${shuffled([2,3]).map(i=>`<button class="full" data-reply="${i}">${q[i]}</button>`).join('')}<div id="reply"></div></div>`
