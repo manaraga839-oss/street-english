@@ -59,7 +59,77 @@ On my way.|Я уже в пути.|I'm on my way.|Неформально|I'm on m
 Count me in.|Я с вами.|Include me in your plans.|Друзья|Beach trip? Count me in.
 I'm all set.|У меня всё готово.|I'm ready.|Неформально|I'm all set for tomorrow.
 Catch you later.|Увидимся позже.|See you later.|Друзья|Catch you later, Alex.
-Take it easy.|Не напрягайся.|Relax.|Друзья|Take it easy this weekend.`.split('\n').map(s=>s.split('|'))
+Take it easy.|Не напрягайся.|Relax.|Друзья|Take it easy this weekend.
+How's it going?|Как у тебя дела?|How are things going?|Знакомство|Hey, Jess! How's it going?
+Long time no see!|Сколько лет, сколько зим!|It's been a long time since we last met.|Знакомство|Long time no see! How's your family?
+You look familiar.|Мы, кажется, где-то встречались.|I think I've seen you before.|Знакомство|You look familiar. Did we go to school together?
+What brings you here?|Какими судьбами здесь?|What is the reason for your visit?|Знакомство|So, what brings you here? Work or vacation?
+Mind if I join you?|Не против, если я к вам присоединюсь?|May I join you?|Знакомство|Mind if I join you for lunch?
+I'm new around here.|Я здесь недавно.|I recently moved to this area.|Знакомство|I'm new around here. Where's the nearest store?
+Small world!|Мир тесен!|What a coincidence that we know the same people!|Знакомство|You know my cousin too? Small world!
+How do you two know each other?|А вы двое откуда друг друга знаете?|How did the two of you meet?|Знакомство|You seem close. How do you two know each other?
+Let's keep in touch.|Давай не терять связь.|Let's stay in contact.|Знакомство|Here's my number. Let's keep in touch.
+It was great meeting you.|Приятно было познакомиться.|It was a pleasure to meet you.|Знакомство|It was great meeting you. Enjoy your trip!
+I'm running late.|Я опаздываю.|I'm behind schedule.|Планы|I'm running late. Start without me.
+Can we take a rain check?|Давай перенесём это на другой раз?|Could we do that another time?|Планы|Dinner tonight? Can we take a rain check?
+I'm tied up.|Я сейчас занят делами.|I'm not available at the moment.|Планы|I'm tied up until three.
+Does Friday work for you?|Тебе подходит пятница?|Is Friday convenient for you?|Планы|Does Friday work for you, or is Saturday better?
+I'll swing by.|Я заскочу.|I'll stop by briefly.|Планы|I'll swing by after work.
+Let's play it by ear.|Давай решим по ходу дела.|Let's decide as things develop.|Планы|The weather might change. Let's play it by ear.
+I'm free after six.|После шести я свободен.|I'm available after six.|Планы|I'm free after six if you want to meet.
+I'll pass this time.|В этот раз я пропущу.|I won't join you this time.|Планы|A hike tomorrow? I'll pass this time.
+Something came up.|Появилось срочное дело.|Something unexpected happened.|Планы|Sorry, something came up. I need to leave.
+See you in a bit.|Скоро увидимся.|I'll see you shortly.|Планы|I'll be downstairs. See you in a bit.
+Could you say that again?|Можешь повторить?|Could you repeat that?|Уточнения|Sorry, could you say that again?
+I didn't catch that.|Я не расслышал.|I didn't hear that clearly.|Уточнения|The music's loud. I didn't catch that.
+What do you mean?|Что ты имеешь в виду?|What are you trying to say?|Уточнения|What do you mean by “later”?
+How do you spell that?|Как это пишется по буквам?|Could you spell that for me?|Уточнения|Your last name is Reed? How do you spell that?
+Could you slow down a little?|Можешь говорить чуть медленнее?|Could you speak a bit more slowly?|Уточнения|I'm still learning English. Could you slow down a little?
+That makes sense.|Теперь понятно, звучит логично.|I understand the reasoning.|Уточнения|Oh, that makes sense. Thanks for explaining.
+I'm not following.|Я потерял нить разговора.|I don't understand your explanation.|Уточнения|I'm not following. Can you give me an example?
+Just to be clear…|Хочу уточнить…|I'd like to clarify one point.|Уточнения|Just to be clear, are we meeting at noon?
+You mean this one?|Ты про этот?|Are you referring to this one?|Уточнения|You mean this one, the blue one?
+Did I get that right?|Я правильно понял?|Did I understand correctly?|Уточнения|We need two tickets. Did I get that right?
+Can I get a ride?|Можешь меня подвезти?|Could you give me a lift?|В городе|Can I get a ride to the station?
+Where should I get off?|Где мне выходить?|Which stop should I get off at?|В городе|Where should I get off for the museum?
+Is it within walking distance?|Туда можно дойти пешком?|Is it close enough to walk there?|В городе|The hotel looks close. Is it within walking distance?
+I missed my stop.|Я проехал свою остановку.|I went past my stop.|В городе|I missed my stop. When's the next one?
+We're almost there.|Мы почти на месте.|We're nearly at our destination.|В городе|We're almost there. I can see the pier.
+Pull over here, please.|Остановите у обочины здесь, пожалуйста.|Please stop at the side of the road here.|В городе|Pull over here, please. I'll walk the rest.
+I'm just around the corner.|Я уже за углом.|I'm very close by.|В городе|I'm just around the corner. I'll be there in a minute.
+Is this seat taken?|Здесь занято?|Is someone sitting here?|В городе|Excuse me, is this seat taken?
+We took a wrong turn.|Мы свернули не туда.|We turned the wrong way.|В городе|We took a wrong turn back at the bridge.
+I'll meet you out front.|Встретимся у главного входа.|I'll meet you outside the main entrance.|В городе|I'll meet you out front in five minutes.
+Just looking, thanks.|Я пока просто смотрю, спасибо.|I'm only browsing, thank you.|Покупки и кафе|Just looking, thanks. I'll ask if I need help.
+I'll take it.|Беру.|I'd like to buy it.|Покупки и кафе|It fits perfectly. I'll take it.
+Can I try it on?|Можно примерить?|May I put it on to check the fit?|Покупки и кафе|I like this jacket. Can I try it on?
+Do you have this in a medium?|У вас есть это в размере M?|Is this available in a medium size?|Покупки и кафе|Do you have this in a medium? The large is too big.
+Could I get this to go?|Можно это с собой?|Could you pack this for me to take away?|Покупки и кафе|Could I get this to go? I have a train to catch.
+What do you recommend?|Что посоветуете?|What would you suggest?|Покупки и кафе|It's my first time here. What do you recommend?
+I'll have the same.|Мне то же самое.|I'd like the same thing.|Покупки и кафе|That looks good. I'll have the same.
+Can we get separate checks?|Можно нам отдельные счета?|Could you give us each our own bill?|Покупки и кафе|Can we get separate checks, please?
+Keep the change.|Сдачи не надо.|You can keep the extra money.|Покупки и кафе|Here's twenty. Keep the change.
+I think there's been a mix-up.|Кажется, произошла путаница.|I think there's been a misunderstanding.|Покупки и кафе|I think there's been a mix-up. I ordered tea.
+I'm on it.|Уже занимаюсь этим.|I'm taking care of it now.|Работа|Need the report? I'm on it.
+I'll get back to you.|Я отвечу тебе позже.|I'll respond to you later.|Работа|I'll check the dates and get back to you.
+Keep me posted.|Держи меня в курсе.|Please keep me informed.|Работа|Keep me posted on the project.
+Let's call it a day.|На сегодня закончим.|Let's finish work for today.|Работа|We've done enough. Let's call it a day.
+I'm all ears.|Я весь внимание.|I'm listening carefully.|Работа|You have an idea? I'm all ears.
+Let's get to the point.|Давай сразу к делу.|Let's focus on the main issue.|Работа|We only have ten minutes. Let's get to the point.
+We're on the same page.|Мы одинаково это понимаем.|We have the same understanding.|Работа|Good, we're on the same page about the budget.
+I'll look into it.|Я в этом разберусь.|I'll investigate it.|Работа|Thanks for reporting the problem. I'll look into it.
+Can you walk me through it?|Объяснишь мне всё по шагам?|Could you explain each step to me?|Работа|I've never used this app. Can you walk me through it?
+That slipped my mind.|Это вылетело у меня из головы.|I forgot about that.|Работа|The meeting! That slipped my mind.
+No way!|Да ладно, не может быть!|I can hardly believe it!|Реакции|No way! You won the whole thing?
+You nailed it!|Ты отлично справился!|You did that perfectly!|Реакции|Great presentation. You nailed it!
+That's a shame.|Как жаль.|That's unfortunate.|Реакции|They canceled the show? That's a shame.
+What a relief!|Какое облегчение!|I'm so relieved!|Реакции|You found the keys? What a relief!
+Fair enough.|Ладно, это разумно.|That's a reasonable point.|Реакции|You need more time? Fair enough.
+It's up to you.|Решать тебе.|It's your decision.|Реакции|We could walk or drive. It's up to you.
+I doubt it.|Сомневаюсь.|I don't think that's likely.|Реакции|Will we get tickets? I doubt it.
+You never know.|Кто знает, всё может быть.|It's hard to predict what will happen.|Реакции|Apply anyway. You never know.
+Fingers crossed!|Держу кулачки!|I'm hoping for a good outcome!|Реакции|My interview is tomorrow. Fingers crossed!
+That was a close call!|Чуть не угодили в беду!|That almost ended badly!|Реакции|That was a close call! The ball nearly hit the window.`.split('\n').map(s=>s.split('|'))
 const themes=['Vice Sunset','Miami Night','Ocean Drive','Everglades','Neon Pink'],prices=[0,50,150,300,600],gates=[0,50,100,150,200,250]
 const num=n=>Number.isSafeInteger(n)&&n>=0?n:0
 function cleanLife(l={}){
@@ -142,10 +212,11 @@ function episode(){
  const off=step?3:2
  $('#task').innerHTML=`<p>${step?'Как ответить по смыслу?':'Что сказал собеседник?'}</p>${shuffled([3,7]).map(i=>`<button class="full" data-choice="${i}">${s[i+off]}</button>`).join('')}<p id="feedback"></p>`
  all('[data-choice]',b=>b.onclick=()=>{
- if(+b.dataset.choice!==k){b.classList.add('wrong');b.disabled=true;$('#feedback').textContent='Попробуй ещё раз. Обрати внимание на «'+s[k+1]+'».';return}
+ if(busy)return;if(+b.dataset.choice!==k){d.errors=(d.errors||0)+1;b.classList.add('wrong');b.disabled=true;$('#feedback').textContent='Попробуй ещё раз. Обрати внимание на «'+s[k+1]+'».';return}
  if(!step){ask(1);return}
- const first=!l.paths[d.ep];l.paths[d.ep]|=1<<route
- saveLife(l,()=>{$('#task').innerHTML=`<p>${s[k+2]}</p><b>${s[k+3]}</b><h2>Пройдено ${first?'+50 XP':'✓'}</h2><button id="returnCity" class="sun full">К карте</button>`;$('#returnCity').onclick=()=>{scene=null;city();scrollTo(0,0)}})
+ const next=state12(),first=!next.paths[d.ep]
+ next.paths[d.ep]|=1<<route
+ saveLife(next,()=>mapFinish(false,first))
  })
  }
  ask(0)
@@ -180,15 +251,64 @@ function recordButton(){
  }catch{stream?.getTracks().forEach(t=>t.stop());b.disabled=false;if(token===recordToken)speechMsg('Для записи нужен доступ к микрофону и поддержка MediaRecorder.')}
  }
 }
+function resultMission({title,section,left,right,details='',actions}){
+ const dialog=document.createElement('dialog')
+ dialog.id='missionDone'
+ dialog.setAttribute('aria-labelledby','missionTitle')
+ dialog.innerHTML=`<img src="mission.webp" alt="Mission Passed!"><div class="finishBody">
+ <div class="finishLabel">VICE CITY &nbsp; • &nbsp; 1986</div>
+ <h2 id="missionTitle">${esc(title)}</h2><p>${esc(section)}</p>
+ <div class="finishScores">${[left,right].map(([n,name])=>`<div><b>${esc(n)}</b>${esc(name)}</div>`).join('')}</div>
+ ${details}
+ ${actions.map(([id,text],i)=>`<button id="${id}" class="full ${i?'':'sun'}" ${i?'':'autofocus'}>${esc(text)}</button>`).join('')}</div>`
+ view.replaceChildren(dialog)
+ const take=i=>{if(!dialog.open)return;dialog.close();actions[i][2]()}
+ actions.forEach(([id],i)=>dialog.querySelector('#'+id).onclick=()=>take(i))
+ dialog.oncancel=e=>{e.preventDefault();take(0)}
+ dialog.showModal()
+}
+function mapFinish(classic,fresh){
+ const d=scene,s=stories[zone],ep=classic?null:encounters[d.ep],k=classic?0:d.route?7:3
+ const actions=[[classic?'mapReturn':'returnCity','К карте',()=>{scene=null;city();scrollTo(0,0)}]]
+ if(!classic)actions.push(['alternative','Пройти другую ветку',()=>{scene={ep:d.ep,route:1-d.route};city();scrollTo(0,0)}])
+ resultMission({title:'Миссия выполнена!',section:s[0]+' · '+(classic?s[1]:ep[0]),
+ left:[(classic?3-d.errors:2-(d.errors||0))+' / '+(classic?3:2),'С первой попытки'],
+ right:[fresh?'+50 XP':'+0 XP',fresh?'За первый финал':'Уже пройдено'],
+ details:classic?'':`<p>${esc(ep[k+2])}</p><b>${esc(ep[k+3])}</b>`,actions})
+}
+let realGroup='',realSearch=''
+function realPool(){
+ const q=realSearch.trim().toLowerCase().replaceAll('’',"'")
+ return slang.filter(a=>(!realGroup||a[3]===realGroup)&&a.join(' ').toLowerCase().includes(q))
+}
+function talk16(){
+ const list=realPool()
+ if(list.length)start12('spoken',shuffled(list).slice(0,10).map(a=>choice12(a,slang,0,1,'Разговорная речь')))
+}
 function realEnglish(){
  const filters=[...new Set(slang.map(s=>s[3]))]
- view.innerHTML=`<h2>Real English</h2><p class="muted">Сравни разговорную и нейтральную фразы. Резкие выражения могут прозвучать грубо. Сокращения из переписки лучше оставить для чатов.</p><button class="full sun" id="talk">Проверить себя · 10</button><select id="style12" aria-label="Стиль речи"><option value="">Все выражения</option>${filters.map(x=>`<option>${x}</option>`).join('')}</select><div id="words12"></div>`
+ view.innerHTML=`<h2>Real English · ${slang.length} фраз</h2><p class="muted">Сравни разговорный и нейтральный варианты. Резкие выражения могут прозвучать грубо. Сокращения из переписки лучше оставить для чатов.</p><input type="search" aria-label="Поиск фраз" id="phraseSearch" placeholder="Поиск на русском или английском" value="${esc(realSearch)}"><select id="style12" aria-label="Стиль или тема"><option value="">Все выражения</option>${filters.map(x=>`<option ${realGroup===x?'selected':''}>${esc(x)}</option>`).join('')}</select><button class="full sun" id="talk"></button><p id="phraseCount" class="muted"></p><div id="words12"></div>`
  function draw(){
- $('#words12').innerHTML=slang.map(([en,ru,plain,t,e],i)=>$('#style12').value&&$('#style12').value!==t?'':`<div class="panel"><div class="tag">${t}</div><h2>${en}</h2>${ru}<p class="muted">Нейтрально · ${plain}</p><p>${e}</p><button data-sound="${esc(e)}">▷ Пример</button> <button data-add="${i}">＋ В словарь</button></div>`).join('')
+ const list=realPool()
+ $('#talk').disabled=!list.length
+ $('#talk').textContent='Проверить себя · '+Math.min(10,list.length)
+ $('#phraseCount').textContent=list.length?'В подборке · '+list.length:'Ничего не найдено. Измени запрос или выбери все выражения.'
+ $('#words12').innerHTML=list.map(a=>{
+ const [en,ru,plain,t,e]=a
+ return `<div class="panel"><div class="tag">${esc(t)}</div><h2>${esc(en)}</h2>${esc(ru)}<p class="muted">Нейтрально · ${esc(plain)}</p><p>${esc(e)}</p><button data-sound="${esc(e)}">▷ Пример</button> <button data-add="${slang.indexOf(a)}">＋ В словарь</button></div>`
+ }).join('')
  sounds();all('[data-add]',b=>b.onclick=()=>{const [en,ru,plain,t,e]=slang[b.dataset.add];addPhrase(b,en,ru,'Real English',t+' · '+plain,e)})
  }
- $('#style12').onchange=draw;draw()
- $('#talk').onclick=()=>start12('spoken',shuffled(slang).slice(0,10).map(a=>choice12(a,slang,0,1,'Разговорная речь')))
+ $('#style12').onchange=e=>{realGroup=e.target.value;draw()}
+ $('#phraseSearch').oninput=e=>{realSearch=e.target.value;draw()}
+ $('#talk').onclick=talk16;draw()
+}
+function talkFinish(score,total,miss){
+ const details=miss.length?`<details class="talkErrors"><summary>Разбор ошибок · ${miss.length}</summary>${miss.map(a=>`<p><b>${esc(a.prompt)}</b><br><del>${esc(a.value)}</del><br><ins>${esc(a.answer)}</ins><br>${esc(a.tip)}</p>`).join('')}</details>`:'<p>Все ответы верны!</p>'
+ const actions=[['repeat12','К фразам',()=>{realEnglish();scrollTo(0,0)}]]
+ if(miss.length)actions.push(['retrySpoken','Повторить ошибки',()=>start12('spoken',shuffled(miss).map(a=>choice12(slang.find(x=>x[0]===a.prompt),slang,0,1,'Работа над ошибками')))])
+ actions.push(['moreSpoken','Ещё один тест',talk16])
+ resultMission({title:'Тест завершён!',section:'Real English · '+(realGroup||'Все темы'),left:[score+' / '+total,'Верно'],right:['+'+score*5+' XP','За ответы'],details,actions})
 }
 function choice12(row,pool,front,back,label){
  const prompt=row[front],answer=row[back],wrong=shuffled([...new Set(pool.filter(a=>a[front]!==prompt).map(a=>a[back]).filter(x=>x!==answer))]).slice(0,3)
@@ -276,6 +396,7 @@ function finish12(){
  view.innerHTML='<button id="retrySave">Сохранить результат</button>'
  const save=()=>saveLife(l,()=>{
  round12=null
+ if(r.kind==="spoken")return talkFinish(score,r.items.length,miss)
  view.innerHTML=`<div class="passport"><div class="tag">${exam?(score>=16?'ЗАЧЁТ':'НУЖНО 16 ИЗ 20'):'ИТОГ'} · +${score*(exam?2:5)} XP</div><h2>${score} / ${r.items.length} · ${Math.round(score/r.items.length*100)}%</h2></div>
  <button class="sun full" id="repeat12">Ещё раз</button>${miss.length?'<h3>Разбор ошибок</h3>':'<p>Всё правильно!</p>'}${miss.map(a=>`<div class="panel"><b>${esc(a.prompt)}</b><p><del>${esc(a.value||'Пропуск')}</del></p><ins>${esc(a.answer)}</ins><p>${esc(a.tip)}</p></div>`).join('')}`
  $('#repeat12').onclick=()=>{render();scrollTo(0,0)}

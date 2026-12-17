@@ -11,7 +11,7 @@ function home(){
  ${mission12().html}
  <button class="sun full" data-go="${a.late.length||n?'study':'recall'}">${a.late.length?'Тренировка · повторить '+a.late.length:n?'Тренировка · новые слова ('+n+')':'Вспомнить всё'} →</button>
  <div class="daily"><h3>Практика</h3>${modeSelect()}</div>
- <button data-go="questions" class="full qEntry"><b>Вопросы</b><small>Строить · понимать · отвечать →</small></button><div class="home-actions">${tile('dict','Диктант','Слушай и пиши')+tile('real','Real English','30 живых фраз')+tile('exam','Экзамен','20 вопросов')+tile('order','Собери фразу','Порядок слов')+tile('verbs','Неправильные глаголы','По 5 за раз')+tile('guide','English Academy','Шпаргалка и тесты')+tile('recall','Вспомнить всё','До 15 карточек')+tile('review','Повтор',a.soon.length+' в ближайшие сутки')}</div>
+ <button data-go="questions" class="full qEntry"><b>Вопросы</b><small>Строить · понимать · отвечать →</small></button><div class="home-actions">${tile('dict','Диктант','Слушай и пиши')+tile('real','Real English','100 живых фраз')+tile('exam','Экзамен','20 вопросов')+tile('order','Собери фразу','Порядок слов')+tile('verbs','Неправильные глаголы','По 5 за раз')+tile('guide','English Academy','Шпаргалка и тесты')+tile('recall','Вспомнить всё','До 15 карточек')+tile('review','Повтор',a.soon.length+' в ближайшие сутки')}</div>
  <details class="panel"><summary>Ещё упражнения</summary><div class="home-actions">${tile('learn','Новые слова',n+' без оценки')+tile('listen','Аудирование','Узнай на слух')+tile('cloze','Заполни пропуск','По контексту')+tile('hard','Сложные слова','Работа над ошибками')+tile('audio','Аудиорежим','Слушай подряд')}</div></details>
  <button class="full" data-go="groups">Наборы · ${collections().length} &nbsp; / &nbsp; Объединить</button>`
  links()
@@ -24,7 +24,7 @@ function viceRender(){if(tab==='questions')Questions.menu();if(tab==='guide')sho
  
  document.body.classList.toggle('profile',tab==='profile')
  if(tab==='profile'){
- view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.5 · Mission Passed</p>`;links();profile12()
+ view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.6 · Street Talk</p>`;links();profile12()
  }
  if(tab==='city')city()
  if(tab==='groups'&&manageGroup===null)mergePanel()
@@ -196,9 +196,9 @@ function city(){if(scene?.ep!==undefined)return episode();
  $('#more').onclick=()=>{
  if(busy)return
  if(scene.i<2){scene.i++;city();return}
- const fresh=!scores[zone];scores[zone]=Date.now()
- commit({city:scores},()=>{view.innerHTML=`<div class="panel"><div class="tag">${s[0]}</div><h2>Миссия выполнена ${fresh?'+50 XP':'✓'}</h2><p>С первой попытки · ${3-scene.errors} из 3</p><button class="sun full" id="mapReturn">К карте</button></div>`
- $('#mapReturn').onclick=()=>{scene=null;zone=(zone+1)%6;city()}})
+ const fresh=!scores[zone]
+ const updated=scores.slice();updated[zone]=Date.now()
+ commit({city:updated},()=>mapFinish(true,fresh))
  }
  })
 }
