@@ -841,7 +841,7 @@ function showGuide(){
  if(guideId!==null||guideRun)return guideDetail()
  const fast=[['Обычно',1],['Сейчас',13],['Случилось',14],['Было в процессе',15],['Опыт или результат',18],['План',17],['Обещание',16],['Если…',20]]
  view.innerHTML=`<div class="daily"><h2>English Academy</h2><button data-go="academy">Мой курс</button></div>
- <div class="gaHero"><div class="tag">ШПАРГАЛКА · ${scores.filter(e=>e>0).length} / ${scores.length} ВЕРНО</div><h2>Как это сказать?</h2>
+ <button class="full qEntry" data-go="questions">Тренажёр вопросов →</button><div class="gaHero"><div class="tag">ШПАРГАЛКА · ${scores.filter(e=>e>0).length} / ${scores.length} ВЕРНО</div><h2>Как это сказать?</h2>
  <input id="findGuide" type="search" aria-label="Поиск по шпаргалке" placeholder="Например, артикль, if, вчера" value="${esc(guideQuery)}">
  <details><summary>Выбрать время по ситуации</summary>${fast.map(([t,i])=>`<button class="full episode" data-read="${i}">${t}<small>${['Simple','Continuous','Past Simple','Past Continuous','Perfect','Планы','will','if'][fast.findIndex(z=>z[1]===i)]} ›</small></button>`).join('')}</details>
  <details><summary>Что такое V1, V2, V3 и -ing?</summary><p>V1 — начальная форма (go), V2 — прошедшая (went), V3 — третья форма (gone). Для процесса добавляй -ing (going). Подлежащее — тот, о ком говорим.</p><button data-go="verbs">Открыть глаголы →</button></details></div>

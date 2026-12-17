@@ -54,3 +54,16 @@ button.skin:disabled{opacity:.74}
 .gaEx{padding:12px 0;overflow:auto;border-bottom:1px solid var(--line)}
 .gaEx button{float:right;margin-left:10px}
 #guideList h3{margin-top:20px}
+.qEntry,.qintro{display:block;text-align:left;background:linear-gradient(118deg,var(--glow),var(--box));border:1px solid var(--line);padding:16px;border-radius:18px}
+.qEntry b{color:var(--sea);font-size:18px}.qEntry small{display:block;margin-top:3px}
+.qintro em{color:var(--sea);font-weight:800}.qintro b{font-size:18px}
+.qstats,.qline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0;font-size:13px}
+.qline>*{flex:1;min-width:0}.qline select{margin:0}.qstats b{display:block;color:var(--sea);font-size:17px}
+.qhelp{border-top:1px solid var(--line);padding:5px 0;scroll-margin-top:10px}
+.qbox h2,.qbox h3{margin:12px 0}.qbox small{font-size:14px}.qbase{border-left:3px solid var(--accent);padding-left:10px}
+#qChosen,#qBank{padding:10px 0;min-height:50px;border-bottom:1px solid var(--line)}
+[data-piece]{margin:3px;padding:9px 11px}
+#qChosen button{color:var(--sea)}
+#qFeedback{scroll-margin-bottom:calc(100px + env(safe-area-inset-bottom))}
+#qInput{font-size:17px;width:100%;padding:10px}
+#qTools{margin-top:12px}
