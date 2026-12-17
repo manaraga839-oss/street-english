@@ -1,0 +1,33 @@
+:root{--accent:#ffa5af;--glow:#442342;--sea:#82eddd;--night:#110e21;--box:#262038;--hue:0deg}
+[data-theme="1"]{--accent:#bd9cff;--glow:#202259;--sea:#87cdff;--night:#070c24;--box:#191c40;--hue:-60deg}
+[data-theme="2"]{--accent:#67f0eb;--glow:#10485e;--sea:#ffd389;--night:#06172a;--box:#0c3144;--hue:185deg}
+[data-theme="3"]{--accent:#d2ed76;--glow:#20533f;--sea:#71edd1;--night:#071d19;--box:#133630;--hue:115deg}
+[data-theme="4"]{--accent:#ff6acb;--glow:#68154b;--sea:#ffc3eb;--night:#220921;--box:#3d1635;--hue:-28deg}
+body{--pink:var(--accent);--line:color-mix(in srgb,var(--accent) 22%,var(--box));background:radial-gradient(ellipse at 87% -10%,var(--glow),transparent 64%),var(--night)}
+nav{background:var(--night)}button.skin,button.sun,button.primary{background:linear-gradient(112deg,var(--accent),var(--sea));color:#141125}
+button.skin:disabled{opacity:.62}
+.panel,.flash,.home-tile:nth-child(n),.item,.metric{background:linear-gradient(130deg,var(--box),var(--night));border-color:var(--line)}
+.home-tile:nth-child(n) b,.tag,.daily span,summary{color:var(--accent)}
+.home-tile:nth-child(4n+1) b,.home-tile:nth-child(4n) b{color:var(--sea)}
+.home-tile{min-height:77px}
+.poster{position:relative;isolation:isolate;overflow:hidden;background:none}
+.poster:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#150d2afa,transparent 95%),url(splash.jpg) center bottom/max(116%,420px) auto;filter:hue-rotate(var(--hue))}
+.poster i,.won b,.episode small,ins,[data-star]{color:var(--sea)}
+.episode{display:flex;align-items:center;text-align:left;justify-content:space-between;background:var(--box);gap:8px}
+.episode small{white-space:nowrap}.bubble{padding:10px 14px;margin:12px 0 12px 18%;background:var(--glow);border-radius:16px;text-align:right}
+.passport{border-radius:20px;padding:22px;background:linear-gradient(120deg,var(--glow),var(--box));border:1px solid var(--line);margin:14px 0}
+.passport h2{font-style:italic;font-size:30px;margin:6px 0}
+.trophies{display:grid;grid-template-columns:repeat(auto-fit,minmax(114px,1fr));gap:7px}
+.trophies div{text-align:center;border-radius:12px;padding:8px 3px;background:var(--night);font-size:13px;color:var(--muted)}
+.trophies b,.trophies small{display:block}.trophies b{font-size:23px}.trophies .won{background:var(--glow);color:white}
+#bank,#picked{padding:10px 0;min-height:55px;border-bottom:1px solid var(--line)}
+[data-chip]{margin:3px}#picked button{color:var(--sea)}
+#typed12{font-size:16px;margin-top:16px}del{color:#ff95ae}ins{text-decoration:none;border-bottom:1px solid}
+audio{max-width:100%;margin-top:10px}
+.card-row{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,40px);gap:1px}
+.card-row .mini{min-width:0;width:40px;padding:0}
+.panel,.card-open,button{overflow-wrap:anywhere}
+.map b{font-size:13px;white-space:nowrap}
+.map [aria-pressed=true] b{background:var(--accent)}
+.missions{margin:8px 0 0}.missions summary{padding:10px 0;font-size:15px}
+.trophies small{font-size:12px}
