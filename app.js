@@ -18,16 +18,54 @@ function collections(){return [...new Set([...(data.groups||[]),...data.cards.ma
 function cleanGroups(g){return Array.isArray(g)?[...new Set(g.map(text).filter(Boolean))]:[]}
 function groupSelect(){return `<label>Коллекция<select id="group"><option value="">Все коллекции</option>${collections().map(g=>`<option value="${esc(g)}" ${collection===g?'selected':''}>${esc(g)}</option>`).join('')}</select></label>`}
 function bindGroup(){const e=$('#group');if(e)e.onchange=()=>{collection=e.value;current=null;flipped=false;render()}}
-function render(){document.body.classList.toggle('focus-training',tab==='study'||(practiceSession&&extraTabs.includes(tab)&&practiceSession.i<practiceSession.items.length)||(tab==='recall'&&!!recallSession&&recallSession.index<recallSession.cards.length));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='home')home();if(tab==='study')study();if(tab==='library')library();if(tab==='import')imports();if(tab==='stats'){stats();addStats();}if(tab==='learn')learn();if(tab==='review')review();if(tab==='settings')settings();if(tab==='groups')groupsScreen();if(tab==='recall')recallScreen();if(['listen','cloze','hard','verbs'].includes(tab))extraScreen();if(tab==='audio')audioScreen();if(tab==='academy')academyScreen();if(tab==='reminders')remindersScreen();viceRender();syncNavigation();refreshReminderUI();}
+function render(){if(tab!=='study')reviewBlock=null;document.body.classList.toggle('focus-training',tab==='study'||(practiceSession&&extraTabs.includes(tab)&&practiceSession.i<practiceSession.items.length)||(tab==='recall'&&!!recallSession&&recallSession.index<recallSession.cards.length));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='home')home();if(tab==='study')study();if(tab==='library')library();if(tab==='import')imports();if(tab==='stats'){stats();addStats();}if(tab==='learn')learn();if(tab==='review')review();if(tab==='settings')settings();if(tab==='groups')groupsScreen();if(tab==='recall')recallScreen();if(['listen','cloze','hard','verbs'].includes(tab))extraScreen();if(tab==='audio')audioScreen();if(tab==='academy')academyScreen();if(tab==='reminders')remindersScreen();viceRender();syncNavigation();refreshReminderUI();}
+let reviewBlock=null
+function reviewFinish(fresh){
+ view.replaceChildren()
+ const d=document.createElement('dialog')
+ d.id='missionDone'
+ d.setAttribute('aria-labelledby','missionTitle')
+ const next=scoped().map(srs).filter(Boolean).map(s=>s.due).sort((a,b)=>a-b)[0]
+ const where=collection?'Набор «'+esc(collection)+'»':'Все наборы'
+ d.innerHTML=`<img src="mission.webp" alt="Mission Passed!"><div class="finishBody">
+ <div class="finishLabel">VICE CITY &nbsp; • &nbsp; 1986</div>
+ <h2 id="missionTitle">Все слова по расписанию повторены!</h2>
+ <p>${where} · ${mode==='en'?'EN → RU':'RU → EN'}</p>
+ <div class="finishScores"><div><b>${reviewBlock.count}</b>Повторено</div><div><b>${fresh.length}</b>Новых слов</div></div>
+ ${next?'<p>Следующее повторение — '+esc(new Date(next).toLocaleString('ru-RU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))+'</p>':''}
+ <button autofocus class="sun full" id="finishHome">На главную</button>
+ ${fresh.length?'<button class="full" id="finishNew">Перейти к новым словам →</button>':''}
+ ${lastGrade?'<button id="finishUndo">↶ Отменить последнюю оценку</button>':''}
+ <div id="msg" role="status"></div></div>`
+ view.append(d)
+ const home=()=>{if(!busy){navTrail=[];resetNav('home')}}
+ d.oncancel=e=>{e.preventDefault();home()}
+ $('#finishHome').onclick=home
+ if($('#finishNew'))$('#finishNew').onclick=()=>{reviewOnly=false;reviewBlock=null;flipped=false;current=null;render()}
+ if($('#finishUndo'))$('#finishUndo').onclick=undoGrade
+ d.showModal()
+}
 function study(){
- const queue=due().filter(c=>!reviewOnly||srs(c));const c=queue.find(c=>c.id===current)||queue[0];current=c?.id||null;
- const title=reviewOnly?'Повторение':'Тренировка';
+ const list=due(),scheduled=list.filter(c=>srs(c)),fresh=list.filter(c=>!srs(c))
+ if(!reviewBlock||reviewBlock.mode!==mode||reviewBlock.collection!==collection){
+  reviewBlock={mode,collection,count:0,done:false}
+ }
+ if(reviewBlock.done)return reviewFinish(fresh)
+ const repeating=scheduled.length>0||reviewOnly
+ const queue=repeating?scheduled:fresh
+ const c=queue.find(c=>c.id===current)||queue[0];current=c?.id||null
+ const title=repeating?'Повторение':'Новые слова'
  view.innerHTML=`<div class="session-top"><div class="session-heading"><button id="studyhome" class="session-back" aria-label="На главную">‹ Главная</button><h2>${title}</h2><span class="session-count">${queue.length} осталось</span></div><details class="session-settings"><summary>⚙ Настройки тренировки</summary><div class="session-options"><p class="muted">${scoped().length} в коллекции · ${today()} оценок сегодня</p>${groupSelect()}${modeSelect()}</div></details>${lastGrade?'<button class="undo-grade full" id="undoGrade">↶ Отменить последнюю оценку</button>':''}</div>`;
  $('#studyhome').onclick=()=>go('home');bindGroup();bindMode();if($('#undoGrade'))$('#undoGrade').onclick=undoGrade;
  if(!c){let next=scoped().map(srs).filter(Boolean).map(s=>s.due).filter(d=>d>Date.now()).sort((a,b)=>a-b)[0];view.insertAdjacentHTML('beforeend',`<div class="session-scroll"><div class="panel empty"><h2>Всё повторено!</h2><p class="muted">${next?'Следующая карточка: '+esc(new Date(next).toLocaleString('ru-RU')):'Нет карточек для этой тренировки.'}</p><button id="refresh">Обновить очередь</button></div></div>`);$('#refresh').onclick=render;return;}
  const front=mode==='en'?c.english:c.russian,back=mode==='en'?c.russian:c.english;
  view.insertAdjacentHTML('beforeend',`<div class="session-scroll" id="sessionScroll"><div class="flash session-card ${flipped?'is-revealed':''}" id="flash"><div class="tag">${esc(c.collection)} · ${esc(c.level||'ENGLISH')}</div><div class="term">${esc(front)}</div>${flipped?`<hr><div class="answer">${esc(back)}</div>${details(c)}`:'<div class="muted">Вспомни значение, затем открой ответ</div>'}</div></div><div class="session-footer">${!flipped?'<button class="primary full" id="reveal">Показать ответ</button>':`<div class="ratings">${['Забыл','Трудно','Помню','Легко'].map((l,i)=>`<button data-grade="${i+1}">${l}<small>${intervalText(schedule(srs(c),i+1).due-Date.now()+1000)}</small></button>`).join('')}</div>`}${mode==='en'||flipped?'<button class="full session-audio" id="speak">▷ Произношение</button>':''}<div id="msg" role="status" class="muted session-msg"></div></div>`);
- if(!flipped){$('#reveal').onclick=()=>{flipped=true;render()};$('#flash').onclick=$('#reveal').onclick;}else document.querySelectorAll('[data-grade]').forEach(b=>b.onclick=async()=>{if(busy)return;busy=true;const grade=Number(b.dataset.grade),now=Date.now(),old=c.srs[mode];c.srs[mode]=schedule(old,grade,now);data.log.push({id:c.id,mode,grade,time:now});try{await write();lastGrade={id:c.id,mode,collection,old,time:now};flipped=false;current=null;render()}catch(e){if(old)c.srs[mode]=old;else delete c.srs[mode];data.log.pop();$('#msg').textContent='Не удалось сохранить оценку. Повтори попытку.'}finally{busy=false}});
+ if(!flipped){$('#reveal').onclick=()=>{flipped=true;render()};$('#flash').onclick=$('#reveal').onclick;}else document.querySelectorAll('[data-grade]').forEach(b=>b.onclick=async()=>{if(busy)return;busy=true;const grade=Number(b.dataset.grade),now=Date.now(),old=c.srs[mode];for(const input of view.querySelectorAll("select,button"))input.disabled=true;c.srs[mode]=schedule(old,grade,now);data.log.push({id:c.id,mode,grade,time:now});try{await write();lastGrade={id:c.id,mode,collection,old,time:now,block:reviewBlock};
+ if(old){
+  reviewBlock.count++
+  reviewBlock.done=!reviewLists().late.length
+ }
+ flipped=false;current=null;render()}catch(e){if(old)c.srs[mode]=old;else delete c.srs[mode];data.log.pop();for(const input of view.querySelectorAll("select,button"))input.disabled=false;$('#msg').textContent='Не удалось сохранить оценку. Повтори попытку.'}finally{busy=false}});
  if($('#speak'))$('#speak').onclick=()=>speak(c.english);
 }
 function library(){let favorites=false;const stars=new Set(state12().saved);view.innerHTML=`<div class="row"><h2>Словарь</h2><button class="primary" id="new">＋ Карточка</button></div><button class="full" id="managegroups">▦ Все категории · ${collections().length}</button><button class="full" id="favorites">☆ Избранное</button><input id="search" type="search" placeholder="Поиск по английскому или переводу" value="${esc(filter)}">${groupSelect()}<div id="msg" role="status"></div><div id="items"></div>`;bindGroup();$('#managegroups').onclick=()=>go('groups');$('#new').onclick=()=>editor();const list=()=>{const q=filter.toLowerCase();const found=scoped().filter(c=>!favorites||stars.has(c.id)).filter(c=>[c.english,c.russian,c.explanation,...c.tags].join(' ').toLowerCase().includes(q));$('#items').innerHTML=found.length?found.map(c=>`<div class="item card-row"><button class="card-open" data-id="${esc(c.id)}"><b>${esc(c.english)}</b><span>${esc(c.russian)}</span><div class="tiny muted">${esc(c.collection)} · ${esc(c.level)}</div></button><button class="mini" aria-label="Избранное" data-star="${esc(c.id)}">${stars.has(c.id)?"★":"☆"}</button><button class="mini" data-audio="${esc(c.id)}" aria-label="Произнести">▷</button><button class="mini danger" data-remove="${esc(c.id)}" aria-label="Удалить карточку">✕</button></div>`).join(''):'<p class="muted">Карточек нет.</p>';all('[data-star]',b=>b.onclick=()=>{if(busy)return;const id=b.dataset.star;const l=state12();if(stars.has(id))stars.delete(id);else stars.add(id);l.saved=[...stars];saveLife(l,list,false)});document.querySelectorAll('[data-id]').forEach(e=>e.onclick=()=>editor(data.cards.find(c=>c.id===e.dataset.id)));document.querySelectorAll('[data-audio]').forEach(e=>e.onclick=()=>speak(data.cards.find(c=>c.id===e.dataset.audio).english));document.querySelectorAll('[data-remove]').forEach(e=>e.onclick=()=>removeCard(data.cards.find(c=>c.id===e.dataset.remove)));};$('#favorites').onclick=e=>{favorites=!favorites;e.currentTarget.textContent=favorites?'★ Показать все':'☆ Избранное';list()};$('#search').oninput=e=>{filter=e.target.value;list()};list();}

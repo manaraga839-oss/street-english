@@ -9,7 +9,7 @@ function home(){
  view.innerHTML=`<div class="poster"><div class="badge">СЕРИЯ · ${streak} ДН. &nbsp; / &nbsp; УР. ${1+Math.floor(xp/250)} · ${xp} XP</div>
  <h2>Street<br><i>Stories</i></h2><button class="sun" data-go="city">Карта города · ${done}/30 →</button></div>
  ${mission12().html}
- <button class="sun full" data-go="${a.late.length||n?'study':'recall'}">${a.late.length||n?'Тренировка · '+a.late.length+' повторить · '+n+' новых':'Вспомнить всё'} →</button>
+ <button class="sun full" data-go="${a.late.length||n?'study':'recall'}">${a.late.length?'Тренировка · повторить '+a.late.length:n?'Тренировка · новые слова ('+n+')':'Вспомнить всё'} →</button>
  <div class="daily"><h3>Практика</h3>${modeSelect()}</div>
  <button data-go="questions" class="full qEntry"><b>Вопросы</b><small>Строить · понимать · отвечать →</small></button><div class="home-actions">${tile('dict','Диктант','Слушай и пиши')+tile('real','Real English','30 живых фраз')+tile('exam','Экзамен','20 вопросов')+tile('order','Собери фразу','Порядок слов')+tile('verbs','Неправильные глаголы','По 5 за раз')+tile('guide','English Academy','Шпаргалка и тесты')+tile('recall','Вспомнить всё','До 15 карточек')+tile('review','Повтор',a.soon.length+' в ближайшие сутки')}</div>
  <details class="panel"><summary>Ещё упражнения</summary><div class="home-actions">${tile('learn','Новые слова',n+' без оценки')+tile('listen','Аудирование','Узнай на слух')+tile('cloze','Заполни пропуск','По контексту')+tile('hard','Сложные слова','Работа над ошибками')+tile('audio','Аудиорежим','Слушай подряд')}</div></details>
@@ -24,7 +24,7 @@ function viceRender(){if(tab==='questions')Questions.menu();if(tab==='guide')sho
  
  document.body.classList.toggle('profile',tab==='profile')
  if(tab==='profile'){
- view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.4 · Question Lab</p>`;links();profile12()
+ view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.5 · Mission Passed</p>`;links();profile12()
  }
  if(tab==='city')city()
  if(tab==='groups'&&manageGroup===null)mergePanel()

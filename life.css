@@ -67,3 +67,16 @@ button.skin:disabled{opacity:.74}
 #qFeedback{scroll-margin-bottom:calc(100px + env(safe-area-inset-bottom))}
 #qInput{font-size:17px;width:100%;padding:10px}
 #qTools{margin-top:12px}
+#missionDone{padding:0;width:min(440px,93vw);max-width:95vw;max-height:calc(95dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;color:#fff;text-align:center;border:1px solid #fc89bd88;border-radius:22px;background:linear-gradient(155deg,#462046,#181329 72%);box-shadow:0 12px 65px #ff268d26}
+#missionDone::backdrop{background:radial-gradient(ellipse at 60% 20%,#482043ee,#0c0917fa)}
+#missionDone img{width:100%;height:auto;display:block}
+.finishBody{padding:17px 19px 10px}
+.finishLabel{color:#ff95c0;letter-spacing:3px;font-size:11px;font-weight:800}
+#missionTitle{margin:8px auto;font-size:clamp(21px,6vw,26px);max-width:330px;line-height:1.12;letter-spacing:-.6px}
+.finishBody p{font-size:13px;color:#dfd3ed}
+.finishScores{display:flex;margin:14px 0;background:#110d2099;border-radius:14px;padding:10px 0}
+.finishScores div{flex:1;font-size:13px}.finishScores div+div{border-left:1px solid #ffffff26}
+.finishScores b{display:block;color:#81f1dc;font-size:26px;line-height:1.15}
+#finishHome{background:linear-gradient(100deg,#ff96b3,#ffcd77);color:#24152a}
+#finishUndo{font-size:13px;background:none;color:#dfd3ed}
+@media(max-height:650px){#missionDone img{max-height:23dvh;object-fit:contain;background:#150d20}.finishBody{padding:9px 14px 2px}.finishScores{margin:6px 0;padding:5px 0}.finishBody p{margin:4px 0}.finishBody .full{margin:3px 0}}
