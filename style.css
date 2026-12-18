@@ -39,3 +39,19 @@ body.focus-training{height:100vh;height:100dvh;min-height:0;overflow:hidden;over
 
 /* v0.9 */
 header{position:relative;padding-right:54px}#globalBack{position:absolute;right:0;top:0;width:44px;height:44px;font-size:24px;padding:0;color:var(--pink);border:1px solid var(--line)}.focus-back{font-size:22px;min-width:44px;padding:0;color:var(--pink)}.verb-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 16px}.verb-actions button{font-size:14px;padding:10px 8px}.verb-guide h3{color:var(--pink);margin-top:8px}.verb-guide p{font-size:15px;line-height:1.55}.verb-guide .example-pair{border-left:2px solid var(--purple);padding-left:12px;margin:12px 0}.verb-guide .example-pair small{display:block}.due-banner{text-align:left;border:1px solid #a34e7d;background:#35223e;padding:12px 14px;border-radius:14px;margin:10px 0;color:#fff;width:100%}.due-banner small{display:block}.reminder-options input[type=time]{max-width:170px}.reminder-options input[type=checkbox]{width:20px;height:20px;margin:0;vertical-align:middle;accent-color:var(--pink)}
+/* Keep text controls readable on small screens without restricting pinch zoom. */
+input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select{font-size:max(16px,1rem)}
+#groupHeading{margin:14px 0 16px}
+#groupHeading small{color:var(--muted)}
+#groupName{display:flex;align-items:center;gap:12px;margin-bottom:5px}
+#groupName h2{flex:1;min-width:0;margin:0}
+#renameGroup{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+#renameGroup input{grid-column:1/-1;font-weight:700;font-size:18px;margin:0;min-width:0}
+#groupHeading #msg:not(:empty){margin:8px 0;color:var(--pink)}
+#groupItems{margin:8px 0 16px}
+#groupItems h4{margin:16px 0 4px;color:var(--pink)}
+#groupActions,#gsearch+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#gsearch+.row{grid-template-columns:1fr 1fr}
+#groupActions button,#gsearch+.row button{font-size:clamp(12px,3.55vw,15px);padding:7px 2px;min-height:44px}
+#groupHeading{margin:8px 0 12px}
+#groupItems .group-card label{font-size:14px}

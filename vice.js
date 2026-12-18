@@ -24,7 +24,7 @@ function viceRender(){if(tab==='questions')Questions.menu();if(tab==='guide')sho
  
  document.body.classList.toggle('profile',tab==='profile')
  if(tab==='profile'){
- view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.7 · Street Stories</p>`;links();profile12()
+ view.innerHTML=`<h2>Профиль</h2><div class="home-actions">${tile('stats','Прогресс',data.cards.length+' карточек')+tile('groups','Наборы','Изменить или объединить')+tile('import','Импорт','Резервная копия')+tile('settings','Озвучка','Голос и скорость')+tile('reminders','Напоминания','Расписание')}</div><p class="muted">10 XP за оценку, 5 за дополнительную практику или верный ответ в Street Life, 2 за верный ответ на экзамене и 50 за первый финал истории. Новый уровень каждые 250 XP.</p><p class="tag">Street English 1.7.1 · Street Stories</p>`;links();profile12()
  }
  if(tab==='city')city()
  if(tab==='groups'&&manageGroup===null)mergePanel()
