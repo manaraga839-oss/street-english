@@ -239,12 +239,12 @@ function recordButton(){
  }catch{stream?.getTracks().forEach(t=>t.stop());b.disabled=false;if(token===recordToken)speechMsg('Для записи нужен доступ к микрофону и поддержка MediaRecorder.')}
  }
 }
-function resultMission({title,section,left,right,details='',actions}){
+function resultMission({title,section,left,right,details='',actions,showLabel=true}){
  const dialog=document.createElement('dialog')
  dialog.id='missionDone'
  dialog.setAttribute('aria-labelledby','missionTitle')
  dialog.innerHTML=`<img src="mission.webp" alt="Mission Passed!"><div class="finishBody">
- <div class="finishLabel">VICE CITY &nbsp; • &nbsp; 1986</div>
+ ${showLabel?'<div class="finishLabel">VICE CITY &nbsp; • &nbsp; 1986</div>':''}
  <h2 id="missionTitle">${esc(title)}</h2><p>${esc(section)}</p>
  <div class="finishScores">${[left,right].map(([n,name])=>`<div><b>${esc(n)}</b>${esc(name)}</div>`).join('')}</div>
  ${details}
@@ -256,13 +256,12 @@ function resultMission({title,section,left,right,details='',actions}){
  dialog.showModal()
 }
 function mapFinish(classic,fresh){
- const d=scene,s=stories[zone],ep=classic?null:encounters[d.ep],k=classic?0:d.route?7:3
+ const d=scene,s=stories[zone],ep=classic?null:encounters[d.ep]
  const actions=[[classic?'mapReturn':'returnCity','К карте',()=>{scene=null;city();scrollTo(0,0)}]]
- if(!classic)actions.push(['alternative','Пройти другую ветку',()=>{scene={ep:d.ep,route:1-d.route};city();scrollTo(0,0)}])
  resultMission({title:'Миссия выполнена!',section:s[0]+' · '+(classic?s[1]:ep[0]),
  left:[(classic?3-d.errors:2-(d.errors||0))+' / '+(classic?3:2),'С первой попытки'],
  right:[fresh?'+50 XP':'+0 XP',fresh?'За первый финал':'Уже пройдено'],
- details:classic?'':`<p>${esc(ep[k+2])}</p><b>${esc(ep[k+3])}</b>`,actions})
+ showLabel:false,actions})
 }
 let realGroup='',realSearch=''
 function realPool(){
